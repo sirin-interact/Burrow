@@ -68,7 +68,7 @@ A player has two or three *legs*: one to the client, one to the backend, and dur
 
 **A new leg may begin in the JVM.** ViaVersion, PacketEvents, Floodgate and Sonar replace the channel initialiser of a side. A flag in shared memory says so. Then Go sends `Open` for every new leg of that side, and neither reads nor writes a byte until the initialiser has run and the first `Road` has come back. If it does not come, the connection is closed, not let through.
 
-A flow can change between direct, picks and all at any time between two packets. Raw is only possible from the first byte on, and can only be left before compression and encryption begin, so no cipher state ever moves between the processes. Who stays longer, for example a player whom Sonar is still checking, stays raw until the end, and the JVM does his compression and encryption.
+A flow can change between direct, picks and all at any time between two packets. Raw is only possible from the first byte on, and can only be left before compression and encryption begin, so no cipher state ever moves between the processes. Who stays longer, for example a player whom Sonar is still checking, stays raw until the end, and the JVM does the compression and encryption for that leg.
 
 Which packets a handler looks at stands in `host/handlers.tsv`: class of the handler, fingerprint of its instructions, packet kinds, tested version. An unknown handler gets everything. That is always right, only slower. ViaVersion's handlers have a row that says "ask": when client and backend speak the same version, ViaVersion itself reports that it has nothing to do, and the flow goes back to direct.
 
@@ -99,7 +99,7 @@ Login and switching have a goroutine of their own. The one that reads never wait
 
 ### Back pressure
 
-The queue of a leg is the buffer, in both directions. When more than 128 KiB wait for a client, the reader of his backend stops until it is down to 32 KiB, and TCP tells the backend. The reader of a client stops in the same way for a slow backend. Packets that are with the JVM count with their slot, otherwise a handler that stands still would fill the memory of the JVM.
+The queue of a leg is the buffer, in both directions. When more than 128 KiB wait for a client, the reader of the backend stops until it is down to 32 KiB, and TCP tells the backend. The reader of a client stops in the same way for a slow backend. Packets that are with the JVM count with their slot, otherwise a handler that stands still would fill the memory of the JVM.
 
 What plugins send on their own cannot be stopped like this. With 2 MiB in a queue that does not move, the client is disconnected.
 
@@ -126,7 +126,7 @@ There is one lane for connections if no plugin touches packets, otherwise half a
 |---|---|---|
 | `Event` | to Java | an event of the API; answered by `Return` with the same number. An exception in a handler is logged and the next handler runs, as on Velocity. `Error` means that the host itself has failed: Go then refuses, and never takes the default result, which for a login is "allowed" |
 | `Call` | both | a question: run a command or complete one; connect a player or ping a server |
-| `Note` | both | a change that needs no answer: a player joined, his server changed; disconnect him, this is the new set of channels |
+| `Note` | both | a change that needs no answer: a player joined, or is on another server now; disconnect this player, this is the new set of channels |
 | `Open`, `Close` | both | a leg that plugins see; its end |
 | `Packets` | both | a batch, with the phase it belongs to |
 | `State` | both | protocol state, threshold, cipher of one flow, at its place between two packets |
@@ -220,7 +220,7 @@ For clients from 1.20.2 on. At the first join, and when a fallback follows a fai
 | | |
 |---:|---|
 | 1 | `ServerPreConnectEvent`. The player goes on playing |
-| 2 | Connect to the new backend and log in there. Until this is done a failure changes nothing for the player. After step 4 he has no server any more: `KickedFromServerEvent`, then the fallback list, and the client stays in the configuration meanwhile |
+| 2 | Connect to the new backend and log in there. Until this is done a failure changes nothing for the player. After step 4 the player has no server any more: `KickedFromServerEvent`, then the fallback list, and the client stays in the configuration meanwhile |
 | 3 | `PlayerEnterConfigurationEvent`, at most 5 s |
 | 4 | In one step, under the lock of the client's queue: begin a new epoch, end an open bundle, send `start_configuration`, open a slot, begin a new phase. Then close the old leg. What the client still sends from the game before it acknowledges is dropped |
 | 5 | Acknowledge the login at the new backend, and send it what the client has said only once: settings, brand, channels. Do not read from it yet. TCP keeps its data |

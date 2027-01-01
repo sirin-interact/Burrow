@@ -56,7 +56,7 @@ With LuckPerms and SkinsRestorer every packet stays on the first road. TAB needs
 
 **Everything about one player has one order.** Events, answers, changes of state and packets of a connection travel through the same pair of ring buffers in shared memory. A plugin that adds a packet handler in `PostLoginEvent` gets every packet that follows. An event handler that takes its time holds up only the player it is about. A packet handler that blocks holds up all players on the same event loop whose packets go through the JVM.
 
-**An event is answered when the plugin is done**, not when its method returns. No thread waits for an `EventTask` that asks a database, and the player can walk while his chat message is being checked.
+**An event is answered when the plugin is done**, not when its method returns. No thread waits for an `EventTask` that asks a database, and the player can walk while a chat message is being checked.
 
 [The architecture document](docs/architecture.md) has the rest: the ten rules that keep this from deadlocking, login and switching step by step, the plugin host, packages, tests, and what still has to be measured.
 
