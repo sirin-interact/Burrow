@@ -37,7 +37,7 @@
 <rect x="168" y="250" width="544" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="186" y="272" font-size="13" fill="#1f2328" font-weight="600" text-anchor="start">Shared memory</text>
 <text x="186" y="290" font-size="11.5" fill="#59636e" font-weight="400" text-anchor="start">lane 0: settings, servers, log</text>
-<text x="186" y="305" font-size="11.5" fill="#59636e" font-weight="400" text-anchor="start">lanes 1 to 8: all about one player, in one order</text>
+<text x="186" y="305" font-size="11.5" fill="#59636e" font-weight="400" text-anchor="start">lanes 1 to 8: each player has one for everything</text>
 <path d="M520 234V330" fill="none" stroke="#bc4c00" stroke-width="2" stroke-linejoin="round" marker-end="url(#bc4c00)" marker-start="url(#bc4c00)"/>
 <text x="530" y="286" font-size="11.5" fill="#1f2328" font-weight="400" text-anchor="start">events, calls</text>
 <path d="M628 234V330" fill="none" stroke="#afb8c1" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#afb8c1)" marker-start="url(#afb8c1)"/>
