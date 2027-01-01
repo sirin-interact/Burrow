@@ -1,0 +1,31 @@
+name: A plugin does not work
+description: One plugin fails or does something else than on Velocity
+title: "Plugin: "
+labels: [plugin]
+body:
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin
+      description: Name, version, and where to download it.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: The answer to burrow --version, and the Velocity version on which the plugin works.
+      placeholder: Burrow v0.1.0, Velocity 4.4.2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened instead of what?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The lines of the plugin in logs/latest.log. Remove addresses, names and secrets that nobody should see.

@@ -1,0 +1,1148 @@
+plugin,id,version,needs,falls_back,requires,fits_velocity_4_4_2,downloads,velocity_servers,page
+Simple Voice Chat,voicechat,2.6.26,api,,,yes,82979086,,https://modrinth.com/plugin/simple-voice-chat
+ViaVersion,viaversion,5.13.3-SNAPSHOT,bytes,,,yes,4501867,,https://modrinth.com/plugin/viaversion
+Plasmo Voice,plasmovoice,2.2.2,api,,,yes,4380249,325,https://modrinth.com/plugin/plasmo-voice
+LuckPerms,luckperms,5.5.95,api,,,yes,3417873,,https://modrinth.com/plugin/luckperms
+ViaBackwards,viabackwards,5.13.3-SNAPSHOT,bytes,,viaversion,yes,3417059,,https://modrinth.com/plugin/viabackwards
+SkinsRestorer,skinsrestorer,15.12.7,names,yes,,yes,2076037,5774,https://modrinth.com/plugin/skinsrestorer
+Geyser,geyser,2.13.0-b1360 (git-master-2dd8024),names,yes,,yes,1806119,,https://modrinth.com/plugin/geyser
+TAB,tab,6.3.0,objects,,,yes,1506057,2297,https://modrinth.com/plugin/tab-was-taken
+PacketEvents,packetevents,2.15.1,bytes,,,yes,1054560,,https://modrinth.com/plugin/packetevents
+ViaRewind,viarewind,${version},bytes,,viaversion viabackwards,yes,1034179,,https://modrinth.com/plugin/viarewind
+Server Redirect,serverredirect,Plugin-1.4.3,api,,,yes,714402,,https://modrinth.com/plugin/server-redirect
+Raknetify,raknetify,0.1.0+alpha.5.196,proxy,,,yes,677041,,https://modrinth.com/plugin/raknetify
+mclo.gs,mclogs,3.4.0,api,,,yes,489698,,https://modrinth.com/plugin/mclogs
+MiniMOTD,minimotd-velocity,2.4.0,api,,,yes,327318,3829,https://modrinth.com/plugin/minimotd
+AuthMeReloaded,authmevelocity,6.1.0-b2795,api,,,yes,235745,,https://modrinth.com/plugin/authmereloaded
+Modern Networking,modernnetworking,1.2.8,api,,,yes,200252,,https://modrinth.com/plugin/modernnetworking
+Maintenance,maintenance,5.1.1,api,,,yes,188688,2425,https://modrinth.com/plugin/maintenance
+PlugManX,plugmanvelocity,3.2.1,manager,,,yes,178216,,https://modrinth.com/plugin/plugmanx
+Dream Displays,dreamdisplays-proxy,1.10.13,api,,,yes,177007,,https://modrinth.com/plugin/dreamdisplays
+Geyser and Floodgate auto uploader,geyserupdater,1.3.0,api,,,yes,172563,,https://modrinth.com/plugin/geyser-and-floodgate-auto-uploader
+Webcam,webcam,4.4.0,api,,,yes,167999,,https://modrinth.com/plugin/webcam-mod
+GeyserExtras [Discontinued],geyserextras,2.0.0-BETA-11,api,,geyser,yes,161198,,https://modrinth.com/plugin/geyserextras
+Advanced Portals,advancedportals,2.8.1,api,,,yes,128907,,https://modrinth.com/plugin/advanced-portals
+AdvancedServerList,advancedserverlist,6.0.0-b4,api,,,yes,126734,833,https://modrinth.com/plugin/advancedserverlist
+LibreLogin,librelogin,0.24.0,bytes,,,no,123352,287,https://modrinth.com/plugin/libre-login
+NoEmotecraft,emotecraft,unspecified,api,,,yes,119394,,https://modrinth.com/plugin/noemotecraft
+InteractiveChat,interactivechatvelocity,2026.1.4.0,objects,,,yes,112901,131,https://modrinth.com/plugin/interactivechat
+pv-addon-groups,pv-addon-groups,2.0.0-beta.2,api,,plasmovoice,yes,111232,,https://modrinth.com/plugin/pv-addon-groups
+CommandWhitelist,commandwhitelist,2.13.1,api,,,yes,106700,,https://modrinth.com/plugin/commandwhitelist
+CommandAPI,commandapi,12.1.0,names,,,yes,104539,,https://modrinth.com/plugin/commandapi
+BetterHud,betterhud,2.2.0-SNAPSHOT-449,objects,,,yes,102016,1,https://modrinth.com/plugin/betterhud2
+Concerto,concerto,2.2.0-rc.2,api,,,yes,96623,,https://modrinth.com/plugin/concerto
+Plan | Player Analytics,plan,5.9 build 3986,api,,,yes,84906,,https://modrinth.com/plugin/plan
+Sonar,sonar,2.1.55,objects raw,,,yes,83295,1608,https://modrinth.com/plugin/sonar
+Floodgate,floodgate,2.2.5-SNAPSHOT (b143-822957f),login,,,yes,79070,,https://hangar.papermc.io/GeyserMC/Floodgate
+pv-addon-lavaplayer-lib,pv-addon-lavaplayer-lib,1.2.3,api,,plasmovoice,yes,77167,,https://modrinth.com/plugin/pv-addon-lavaplayer-lib
+LimboAPI,limboapi,1.2.0,limbo,,,no,76910,1823,https://modrinth.com/plugin/limboapi
+AuthMeVelocity,authmevelocity,4.3.0,names,yes,,yes,75725,532,https://modrinth.com/plugin/authmevelocity
+Memory Leak,memoryleak,2.1.0,api,,,yes,74965,,https://modrinth.com/plugin/memory-leak
+LoginTo,loginto,4.2.2,api,,,yes,72331,8,https://modrinth.com/plugin/login-to
+SignedVelocity,signedvelocity,1.5.0,names,yes,,yes,68143,1365,https://modrinth.com/plugin/signedvelocity
+AuctionHousePlus,auctionhouse,4.1,api,,,yes,65296,,https://modrinth.com/plugin/auctionhouseplus
+GravesX,gravesx,2026.4.9.5,api,,,yes,62786,,https://modrinth.com/plugin/gravesx
+Music HUD,music_hud,1.4.0-beta-1,api,,,yes,62765,,https://modrinth.com/plugin/music-hud
+CleanPing,cleanping,1.7.1,api,,,yes,62627,186,https://modrinth.com/plugin/cleanping
+PAPIProxyBridge,papiproxybridge,1.8.4-1959e64,api,,,yes,60385,846,https://modrinth.com/plugin/papiproxybridge
+pv-addon-broadcast,pv-addon-broadcast,1.1.1,api,,plasmovoice,yes,57006,,https://modrinth.com/plugin/pv-addon-broadcast
+LimboAuth,limboauth,1.1.14,objects login limbo,,limboapi,no,54672,1269,https://modrinth.com/plugin/limboauth
+DonutScoreboard,donutscoreboard,2.2,api,,,yes,54334,,https://modrinth.com/plugin/donutscoreboard
+ForcePack,forcepack,1.3.75-SNAPSHOT,api,,,yes,52791,366,https://modrinth.com/plugin/forcepack
+Server Waypoint,server_waypoint,4.1.1,api,,,yes,51503,7,https://modrinth.com/plugin/server_waypoint
+AntiPopup,antipopup,13.3,bytes,,,yes,50365,,https://modrinth.com/plugin/antipopup
+MiniPlaceholders,miniplaceholders,3.2.0,api,,,yes,48072,361,https://modrinth.com/plugin/miniplaceholders
+SayanVanish,sayanvanish,1.7.2-build.32-3a05a35,names,yes,,yes,47415,,https://modrinth.com/plugin/sayanvanish
+ResourcePackManager,resourcepackmanager,2.5.0,names,yes,,yes,46664,,https://modrinth.com/plugin/resourcepackmanager
+Discord Statusbot,discord_statusbot,20.1,api,,,yes,46228,7,https://modrinth.com/plugin/discord-statusbot
+Velocitab,velocitab,1.7.11-581fef9,objects,,,yes,44666,569,https://modrinth.com/plugin/velocitab
+LibertyBans,libertybans,1.2.0-M1,api,,,yes,44198,,https://modrinth.com/plugin/libertybans
+Fake Player Plugin 2.0 (FPP),fpp,2.0.5,api,,,yes,43918,,https://modrinth.com/plugin/fake-player-plugin-fpp
+Carbon Chat,carbonchat,3.0.0-beta.39,api,,luckperms,yes,42128,79,https://modrinth.com/plugin/carbon
+SimpleVoice-Geyser,svg,0.1.5,api,,,yes,41620,,https://modrinth.com/plugin/simplevoice-geyser
+ctLib,ctlib,0.1.0,api,,,yes,41301,,https://modrinth.com/plugin/ctlib
+Orbital Strike Cannon V2,orbitalstrike,1.4.0,api,,,yes,39724,,https://modrinth.com/plugin/orbital-strike-cannon-v2
+FlectonePulse,flectonepulse,1.16.0,api,,,yes,38464,,https://modrinth.com/plugin/flectonepulse
+ViaAprilFools,viaaprilfools,4.3.1-SNAPSHOT,bytes,,viaversion viabackwards,yes,37812,,https://modrinth.com/plugin/viaaprilfools
+Tebex,tebex,2.4.6,api,,,yes,33054,,https://modrinth.com/plugin/tebex
+XD's Library,xdlib,7.6.0-velocity,api,,,yes,32998,,https://modrinth.com/plugin/xdlib
+Console Spam Fix : Reborn,consolespamfixreborn,2.1.0,api,,,yes,32800,88,https://modrinth.com/plugin/console-spam-fix-reborn
+ajQueue,ajqueue,2.9.1-b279,api,,,yes,31717,,https://modrinth.com/plugin/ajqueue
+MCKotlin,mckotlin-velocity,1.5.1-k2.4.20,api,,,yes,31454,,https://modrinth.com/plugin/mckotlin
+LimboFilter,limbofilter,1.1.19,objects login limbo,,limboapi,no,29789,605,https://modrinth.com/plugin/limbofilter
+AntiCrasher,anticrasher,2.0.11,bytes,,,yes,29681,,https://modrinth.com/plugin/anticrasher
+VPacketEvents,vpacketevents,1.2.0,objects,,,yes,28201,,https://modrinth.com/plugin/vpacketevents
+VoiceCraft.Java,voicecraft-java,2.0.0-beta.2,api,,,yes,28144,,https://modrinth.com/plugin/voicecraft.java
+SimpleWhitelist,simplewhitelist,2.1.0,api,,,yes,27988,,https://modrinth.com/plugin/simplewhitelist
+Paper Fight Bot (PvP Bot),fightbot,6.6.3,api,,,yes,25719,,https://modrinth.com/plugin/paper-fight-bot
+BetterMessages,bettermessages,3.3.1,api,,,yes,24530,,https://modrinth.com/plugin/bettermessages
+vane,vane-velocity,1.23.0,names,yes,,yes,24497,,https://modrinth.com/plugin/vane
+QueQiao,queqiao,0.6.1-beta.1,api,,,yes,24120,,https://modrinth.com/plugin/queqiao
+ESU,esu,1.2.1-dev-23,names,yes,,yes,23612,38,https://modrinth.com/plugin/esu
+Ambassador,ambassador,1.4.5,proxy,,,yes,22109,836,https://modrinth.com/plugin/ambassador
+EpicGuard,epicguard,7.6.1,api,,,yes,21197,7,https://modrinth.com/plugin/epicguard
+FoxGate AntiVPN,foxgate,1.2.0-pre12,api,,,no,20377,225,https://modrinth.com/plugin/foxgate
+TheNewEconomy,tne_velocity,0.1.4.0,api,,,yes,19743,,https://modrinth.com/plugin/tne
+Apollo,apollo,1.3.0,api,,,yes,19368,,https://modrinth.com/plugin/lunar-client-apollo
+LeafRTP | Random Teleport,rtp,3.0.0-beta.2,api,,,yes,19362,,https://modrinth.com/plugin/leafrtp
+MC-Sync,mc-sync,2.2.35,api,,,yes,19083,,https://modrinth.com/plugin/minecraft-sync
+EaglercraftXServer,eaglerxserver,1.1.1,proxy,,,no,19012,,https://modrinth.com/plugin/eaglercraftxserver
+AntiHealthIndicator,antihealthindicator,2.5.1,bytes,,packetevents,yes,18458,,https://modrinth.com/plugin/antihealthindicator
+LANBroadcaster,lanbroadcaster,2.4.0,api,,,yes,17887,,https://modrinth.com/plugin/lanbroadcaster
+ProAntiTab,proantitab,2.4.3,objects,,,yes,17767,180,https://modrinth.com/plugin/proantitab
+SimpleCloud API Plugin,simplecloud-api,0.1.0-platform.67-dev.17.1-8222db4,api,,,yes,17612,,https://modrinth.com/plugin/simplecloud-api-plugin
+VLobby,vlobby,2.1.1,api,,mckotlin-velocity,yes,17541,294,https://modrinth.com/plugin/vlobby
+FacilisCommon,faciliscommon,1.0.6-SNAPSHOT,api,,,yes,16951,2,https://modrinth.com/plugin/faciliscommon
+HUB,hub,dev,api,,,yes,16829,,https://modrinth.com/plugin/hub
+AutoUpdatePlugins,autoupdateplugins,12.2.0,api,,,yes,16567,49,https://modrinth.com/plugin/autoupdateplugin
+Orbital Strike Cannon Recreation,orbitalstrike,1.1.1,api,,,yes,15954,,https://modrinth.com/plugin/orbital-strike-cannon-recreation
+Enchant Limiter,enchantlimit,1.1.2,api,,,yes,15871,,https://modrinth.com/plugin/enchant-limit
+Anti VPN,serverantivpn,1.5.7-BETA-b1,api,,,yes,15534,28,https://modrinth.com/plugin/santivpn
+AutoUpdateGeyser,autoupdategeyser,7.1.0,api,,,yes,15350,145,https://modrinth.com/plugin/autoupdategeyser
+FastMOTD,fastmotd,1.0.10,proxy,,,no,14813,319,https://modrinth.com/plugin/fastmotd
+Vanish++,vanishpp-velocity,1.2.4,api,,,yes,14705,,https://modrinth.com/plugin/vanish-plus-plus
+Custom F3 Brand,customf3brand,1.2.1,objects,,,yes,14642,111,https://modrinth.com/plugin/customf3brand
+MapModCompanion,mapmodcompanion,0.10.0,api,,,yes,14221,175,https://modrinth.com/plugin/modmapcompanion
+VeloAuth,veloauth,1.6.5,api,,,yes,14166,485,https://modrinth.com/plugin/veloauth
+CleanStaffChat,cleanstaffchat,1.17.9,api,,,yes,13632,240,https://modrinth.com/plugin/cleanstaffchat
+AutoMessage [1.21],automessage,3.0.1,api,,,yes,13419,,https://modrinth.com/plugin/automessage
+VelocityTools,velocity-tools,1.2.4,proxy,,,no,13336,410,https://modrinth.com/plugin/velocitytools
+HuskChat,huskchat,3.0.4-dc1701a,names,yes,,yes,13314,49,https://modrinth.com/plugin/huskchat
+SQLib,sqlib,3.2.9,api,,,yes,13253,,https://modrinth.com/plugin/sqlib
+LogFilter,logfilter,3.2.0,api,,,yes,13177,,https://modrinth.com/plugin/logfilter
+azuvotifier,nuvotifier,3.4.0-beta.0,api,,,yes,12787,111,https://modrinth.com/plugin/azuvotifier
+UltimateAntiBot,ultimateantibot-velocity,4.1.2-ABYSS,api,,,no,12714,,https://modrinth.com/plugin/ultimateantibot
+CommandBridge,commandbridge,3.3.7,names,,commandapi,yes,12594,58,https://modrinth.com/plugin/commandbridge
+Fair Play for Xaero's Maps,xaero-fair-play,0.2.2,api,,,yes,12175,,https://modrinth.com/plugin/fair-play-for-xaeros-maps
+Velocity Limbo Handler,velocity-limbo-handler,2.0.0,api,,,yes,11597,265,https://modrinth.com/plugin/velocity-limbo-handler
+StreamlineCore,streamlinecore,2.6.1.12,api,,,yes,10351,3,https://modrinth.com/plugin/streamline
+Packet Auth,packetauth,1.6.4,api,,,yes,10310,,https://modrinth.com/plugin/packetauth
+KotlinMC,kotlin,2.2.20,api,,,yes,10026,,https://modrinth.com/plugin/kotlinmc
+Yeth's TPA,yeths_tpa,1.1.0,api,,,yes,9906,,https://modrinth.com/plugin/yeths-tpa
+LotterySix,lotterysix,2026.1.4.0,api,,,yes,9641,4,https://modrinth.com/plugin/lotterysix
+SimpleProxyChat,simpleproxychat,1.0.4,api,,,yes,9614,295,https://modrinth.com/plugin/simpleproxychat
+KickRedirect,kickredirect,2.0.11,api,,,yes,9051,131,https://modrinth.com/plugin/kickredirect
+AutoViaUpdater,autoviaupdater,10.1.0,api,,,yes,8841,88,https://modrinth.com/plugin/autoviaupdater
+ClientCatcher,clientcatcher,3.2.3,api,,mckotlin-velocity,yes,8822,65,https://modrinth.com/plugin/clientcatcher
+Bedrock Simple Voice,bedrocksimplevoice,0.5.0,api,,,yes,8760,,https://modrinth.com/plugin/bedrock-simple-voice
+PistonMOTD,pistonmotd,5.4.1,api,,,no,8500,229,https://modrinth.com/plugin/pistonmotd
+FileCleaner,filecleaner,v4.0.2,api,,,yes,8497,21,https://modrinth.com/plugin/filecleaner
+PlayerCrasher,playercrasher,3.0.2,bytes,,packetevents,yes,8432,,https://modrinth.com/plugin/playercrasher
+xLogin,xlogin,v1.0.8-R,api,,,yes,8427,,https://modrinth.com/plugin/xlogin
+ProtoWeaver,protoweaver,1.5.1,api,,,yes,8308,,https://modrinth.com/plugin/protoweaver
+LibreLoginProd,librelogin,0.25.11,bytes,,,yes,7923,153,https://modrinth.com/plugin/libreloginprod
+UnifiedMetrics,unifiedmetrics,@version@,api,,,yes,7874,,https://modrinth.com/plugin/unifiedmetrics
+MiraiMC,miraimc,1.10-rc1,api,,,yes,7711,,https://modrinth.com/plugin/miraimc
+FloodgateRelink,floodgaterelink,1.0,login,,floodgate,yes,7658,,https://modrinth.com/plugin/floodgaterelink
+NookureStaff Oss,nookurestaff,1.5.9-5aaadde,api,,,yes,7538,,https://modrinth.com/plugin/staff
+VelocityReport,velocityreport,3.11.8,api,,,yes,7347,,https://modrinth.com/plugin/velocityreport
+velocity-hub-command,velocity-hub,1.12-SNAPSHOT,api,,,yes,7334,564,https://modrinth.com/plugin/velocity-hub-command
+TaterLib,taterlib,1.1.0-R0.16-SNAPSHOT,api,,,yes,7080,,https://modrinth.com/plugin/taterlib
+LimboAuth Social Addon,limboauth-social-addon,1.0.11-SNAPSHOT,objects login limbo,,limboauth,no,6905,225,https://modrinth.com/plugin/limboauth-socialaddon
+AdvancedSensitiveWords,advancedsensitivewords,2.3.0-release,api,,,yes,6886,9,https://modrinth.com/plugin/advancedsensitivewords
+ServerPermissions,serverpermissions,1.3.3,api,,,yes,6852,,https://modrinth.com/plugin/serverpermissions
+EnhancedVelocity,enhancedvelocity,1.3.1,api,,,yes,6840,113,https://modrinth.com/plugin/enhancedvelocity
+ServerUtils,serverutils,3.5.4,manager,,,yes,6804,,https://modrinth.com/plugin/serverutils
+Literally Nothing,literally_nothing,1.0.6,api,,,yes,6785,,https://modrinth.com/plugin/literally-nothing
+Playtime Velocity,velocityplaytime,1.10,api,,,yes,6349,136,https://modrinth.com/plugin/playtime-velocity
+FastLoginPlus,fastloginplus,1.5.1-3d68e7d,names,yes,,yes,6211,,https://modrinth.com/plugin/fastloginplus
+VaultEconomy,vaulteconomy,4.1.0-rc1,api,,,yes,6192,,https://modrinth.com/plugin/vaulteconomy
+LoginMe,loginme,2.0.0,api,,,no,6009,,https://modrinth.com/plugin/loginme
+DDoSDefender,ddosdefender,Release V2.0,bytes,,packetevents,yes,6000,,https://modrinth.com/plugin/ddosdefender
+Proxy Essentials,simplecloud-proxy-essentials,1.4.1,api,,simplecloud-api,yes,5978,,https://modrinth.com/plugin/proxy-essentials
+RustyConnector,rustyconnector-velocity,0.9.3,api,,,yes,5947,4,https://modrinth.com/plugin/rustyconnector
+SimpleStaffChat,simplestaffchat,4.3.4,api,,signedvelocity,yes,5796,15,https://modrinth.com/plugin/simplestaffchat
+EasyCommandBlocker,easycommandblocker,1.20.1,api,,,yes,5545,,https://modrinth.com/plugin/easy-command-blocker
+Server Shader Gate & Enforcer,server_shader_gate_and_enforcer,1.0-release,api,,,yes,5422,,https://modrinth.com/plugin/server-shader-gate-enforcer
+YeeeesMOTD,yeeeesmotd,1.4.3,api,,,yes,5328,,https://modrinth.com/plugin/yeeeesmotd
+LittleSkin Plugin,littleskinplugin,1.1.1,api,,,yes,5309,8,https://modrinth.com/plugin/littleskin
+Server Connection Plugin,simplecloud-connection,1.2.4,api,,simplecloud-api,yes,5308,,https://modrinth.com/plugin/server-connection-plugin
+Bamboo Music in Minecraft,allmusic,114.514,api,,,yes,5282,,https://modrinth.com/plugin/allmusic-localapi
+loginPassword,loginpassword,2.1,api,,,yes,5276,,https://modrinth.com/plugin/loginpassword
+pv-addon-nickname,pv-addon-nickname,2.1.3,api,,plasmovoice,yes,5252,,https://modrinth.com/plugin/pv-addon-nickname
+Commander,commander,5.2.0,api,,,yes,5194,,https://modrinth.com/plugin/commander-1
+VelocityResourcepacks,velocityresourcepacks,1.9.0 (build 624),api,,,yes,5176,,https://modrinth.com/plugin/velocityresourcepacks
+PlayerDataSync,playerdatasync,27.01-Alpha.1,api,,,yes,5151,,https://modrinth.com/plugin/playerdatasync
+VelocityScoreboardAPI,velocity-scoreboard-api,2.1.3,objects,,,yes,5019,1826,https://modrinth.com/plugin/velocityscoreboardapi
+VelocityChat,velocity_chat,1.8.7-beta.0,api,,,no,4999,,https://modrinth.com/plugin/velocitychat
+X-SetSpawn,x-setspawn,2.4,api,,,yes,4997,4,https://modrinth.com/plugin/xsetspawn
+AlwaysAuth,alwaysauth,0.0.1,names,,,yes,4991,,https://modrinth.com/plugin/alwaysauth
+quark-plugin,quark-velocity,2.0,api,,,yes,4969,,https://modrinth.com/plugin/quark-plugin
+AlwaysOnline,alwaysonline,6.5.1,api,,,yes,4863,59,https://modrinth.com/plugin/alwaysonlineplugin
+ValioBungee,redisbungee,0.12.5,api,,,yes,4787,,https://modrinth.com/plugin/redisbungee
+Cloud Command Plugin,simplecloud-command,1.2.2,api,,simplecloud-api,yes,4770,,https://modrinth.com/plugin/cloud-command-plugin
+Custom MOTD,custommotd,1.3,api,,,yes,4769,,https://modrinth.com/plugin/custom-motd
+VelocityUtils,velocityutils,4.6,api,,luckperms,yes,4699,65,https://modrinth.com/plugin/velocityutils-rexi
+ServerFlared,serverflared,1.2.2-stable.1,api,,,yes,4689,,https://modrinth.com/plugin/serverflared
+ZSTD Compresser,zstd_velocity,0.2.0-Beta,raw,,,yes,4662,,https://modrinth.com/plugin/zstd-compresser
+VelocityPlayerListQuery,velocityplayerlistquery,1.4.0,api,,,yes,4630,,https://modrinth.com/plugin/velocityplayerlistquery
+advancedchat-next,advancedchat-next,0.3.0,api,,,yes,4574,,https://modrinth.com/plugin/advancedchat-next
+Velocity/hub,vhub,2.0,api,,,yes,4573,,https://modrinth.com/plugin/velocity-hub
+Broadcast++ | The Ultimate Broadcast Plugin,broadcastplusplus,2.6.0,api,,,yes,4527,,https://modrinth.com/plugin/broadcast-plus-plus
+Connection Guard AntiVPN,connection-guard,0.7.0,names,yes,,yes,4497,63,https://modrinth.com/plugin/connectionguard
+Tip4serv Donation Webstore,tip4serv,1.0-SNAPSHOT,api,,,yes,4479,,https://modrinth.com/plugin/tip4serv
+AutoServer,autoserver,1.5.6,api,,,yes,4459,,https://modrinth.com/plugin/autoserver
+GeyserPackSync,geyserpacksync,2.0-SNAPSHOT,bytes,,geyser,yes,4425,,https://modrinth.com/plugin/geyserpacksync
+Leaf,leaf,5.2.2,names,yes,,no,4403,25,https://modrinth.com/plugin/leaf
+Minecraft Authentication,minecraftauth,2.2.0,api,,,yes,4398,,https://modrinth.com/plugin/minecraft-authentication
+StreamingModule,streamingmodule,5.6.4,api,,smlib,yes,4237,,https://modrinth.com/plugin/streamingmodule
+Parties,parties,3.2.9,api,,,no,4233,34,https://modrinth.com/plugin/parties
+Notify Plugin,simplecloud-notify,1.2.2,api,,simplecloud-api,yes,4194,,https://modrinth.com/plugin/notify-plugin
+Proxy Messages,proxymessages,4.0.1,api,,,yes,4157,41,https://modrinth.com/plugin/proxy-messages
+QUIPT,quiptproxy,2.0.1,api,,,yes,4154,,https://modrinth.com/plugin/quipt
+Velocity-Skript,velocityskript,2.3.542,api,,,yes,4139,,https://modrinth.com/plugin/velocity-skript
+Socialismus,socialismus,2.0.0-RC6.1,api,,,yes,4130,,https://modrinth.com/plugin/socialismus
+Velocity Discord,discord,2.0.0,api,,,yes,4082,,https://modrinth.com/plugin/velocitydiscord
+SMLib,smlib,2.2,api,,,yes,4077,,https://modrinth.com/plugin/smlib
+ServerPulse,serverpulse,0.5.6-SNAPSHOT,api,,,yes,3996,,https://modrinth.com/plugin/serverpulse
+SmartRejoin,smartrejoin,1.4.2,names,yes,,yes,3994,,https://modrinth.com/plugin/smartrejoin
+Velocircon,velocircon,1.0.7,names,,,yes,3928,363,https://modrinth.com/plugin/velocircon
+PooperMC,pooper,1.1.3+build.1,api,,,yes,3926,,https://modrinth.com/plugin/pooper
+ServerSwitch,serverswitch,2.1.1,api,,aa_jsmysqlfix,yes,3922,,https://modrinth.com/plugin/serverswitch
+MoeMusic,moemusic,1.6.0,api,,,yes,3906,,https://modrinth.com/plugin/moemusic
+Limited Offline Mode,limited-offline-mode,1.2,api,,,yes,3857,23,https://modrinth.com/plugin/limited-offline-mode
+ServerMaintenance,servermaintenance,1.0.0,api,,,yes,3796,,https://modrinth.com/plugin/servermaintenance
+Kauri AntiVPN,kaurivpn,1.10.1.1,api,,,yes,3727,63,https://modrinth.com/plugin/kauri-antivpn
+NAT-MOTD,natmotd,${version},api,,,yes,3626,,https://modrinth.com/plugin/nat-motd
+PixelMOTD,pixelmotd,9.3.9-SNAPSHOT,api,,,yes,3549,40,https://modrinth.com/plugin/pixelmotd
+PicoLimbo Java Wrapper,pico_limbo_java_wrapper,1.0,api,,,yes,3484,,https://modrinth.com/plugin/picolimbo-java-wrapper
+mServerLinks,mserverlinks,0.0.11,api,,,yes,3477,6,https://modrinth.com/plugin/mserverlinks
+WorldChatter,worldchatter,3.2.7,bytes,,,yes,3471,,https://modrinth.com/plugin/worldchatter
+PSG LOGIN,psglogin,1.0.6,api,,,yes,3418,,https://modrinth.com/plugin/psg-login
+Gatekeeper,gatekeeper,1.6.3,api,,,yes,3380,3,https://modrinth.com/plugin/gatekeeper-mc
+BedrockGUI,bedrockgui,2.0.12,login,,floodgate,yes,3310,,https://modrinth.com/plugin/bedrockgui
+MCEEW,mceew,2.11.0,api,,,yes,3297,3,https://modrinth.com/plugin/mceew
+peyaj's Auth - Login System,peyajauth,1.9.4,api,,,yes,3285,37,https://modrinth.com/plugin/peyajauth
+Double Doors Server,doubledoors-velocity,1.5.1,api,,,yes,3267,,https://modrinth.com/plugin/double-doors-server
+vMessage,vmessage,2.0.0,api,,,yes,3148,113,https://modrinth.com/plugin/vmessage
+Proxy Command Reloaded,proxy-command,,api,,,yes,3136,,https://modrinth.com/plugin/proxy-command-reloaded
+ResourcePackNoUpload,resource-pack-no-upload,1.16.2,api,,,yes,3120,,https://modrinth.com/plugin/resourcepacknoupload
+oωo velocity plugin,owo-velocity,0.1.2,api,,,yes,3109,,https://modrinth.com/plugin/owo-velocity-plugin
+VelocityPteroPower,velocity-ptero-power,0.9.6-beta,api,,,yes,3079,81,https://modrinth.com/plugin/velocitypteropower
+TitleAnnouncer,titleannouncer,3.1.0,api,,,yes,3027,,https://modrinth.com/plugin/titleannouncer
+Fancy Tags,fancytags,1.0.1,api,,,yes,2981,,https://modrinth.com/plugin/fancytags
+Expressions Provider,expressionsprovider,2.0.0,api,,miniplaceholders,yes,2922,,https://modrinth.com/plugin/expressions-provider
+MaintenanceAddon,maintenanceaddon,3.0.0,api,,maintenance,yes,2917,,https://hangar.papermc.io/kennytv/MaintenanceAddon
+BetterAnticheat,betteranticheat,1.0.0,bytes,,packetevents,no,2876,,https://modrinth.com/plugin/betteranticheat
+hyperMOTD,hypermotd,1.0.3,api,,,yes,2861,6,https://modrinth.com/plugin/hypermotd
+AdvancedLinks,advancedlinks,2.2.1,api,,,yes,2780,,https://modrinth.com/plugin/advancedlinks
+ProxyChat,proxychat,1.0.1,api,,,no,2780,,https://modrinth.com/plugin/proxychat
+DS-Ads,ds-ads,9.1.0,api,,,yes,2762,,https://modrinth.com/plugin/ds-ads
+TeamChat,teamchat,1.0,api,,,yes,2761,,https://modrinth.com/plugin/teamchat
+BannerMOTD,bannermotdvelocity,1.0.0,api,,,yes,2759,36,https://modrinth.com/plugin/bannermotd
+tpagui,tpagui,1.3.0,api,,,yes,2732,,https://modrinth.com/plugin/tpagui
+VelocityCommandForward,velocity-command-forward,1.2.0,api,,,yes,2731,,https://modrinth.com/plugin/velocitycommandforward
+Global Whitelist,global-whitelist,1.2.1,api,,,yes,2726,,https://modrinth.com/plugin/global-whitelist
+AdvancedPlHide,advancedplhide,2.6,objects,,protocolize,no,2723,1,https://modrinth.com/plugin/advancedplhide
+CustomCommands,customcommands,1.2,api,,,yes,2721,,https://modrinth.com/plugin/customcommandsvelocity
+exaroton,exaroton,2.0.6,api,,,yes,2706,,https://modrinth.com/plugin/exaroton
+VoidAC,voidbridge,2.8.2,api,,,yes,2703,,https://modrinth.com/plugin/voidac
+DynastyEconomy,blockdynastyeconomy,2.0,api,,,yes,2681,,https://modrinth.com/plugin/dynastyeconomy
+SocketSVC,socketsvc-proxy,0.2.7,names,yes,,yes,2660,,https://modrinth.com/plugin/socketsvc
+Login+,loginplus,1.0.2,api,,,yes,2638,,https://modrinth.com/plugin/loginplus
+MC-Data-Bridge,mc-data-bridge,2.2.4,api,,,yes,2621,,https://modrinth.com/plugin/mc-data-bridge
+New Bedwars,newbedwars-proxy,3.0.0,api,,,yes,2618,,https://modrinth.com/plugin/new-bedwars
+AuthMeProxy,authmeproxy,1.0,api,,,yes,2615,12,https://modrinth.com/plugin/authmeproxy
+VCustomBrand,vcustombrand,1.0.5,objects,,,yes,2612,,https://modrinth.com/plugin/vcustombrand
+NetworkJoinMessages,networkjoinmessages,3.6.2,bytes,,,yes,2606,160,https://modrinth.com/plugin/networkjoinmessages
+velostat,velostat,2.0,api,,,yes,2597,8,https://modrinth.com/plugin/velostat
+ControlBans,controlbans,6.8,api,,,yes,2565,,https://modrinth.com/plugin/controlbans
+DiscordBridge Velocity,discord_bridge_velocity,1.7,api,,luckperms,yes,2553,15,https://modrinth.com/plugin/discordbridgevelocity
+Velocity Alert,alert,1.8,api,,,yes,2516,,https://modrinth.com/plugin/velocity-alert
+Mod Detector Plugin,moddetector,1.3.0-velocity,api,,,yes,2486,,https://modrinth.com/plugin/mod-detector-plugin
+Moonbase,moonbase,1.2.6,api,,luckperms libertybans,yes,2476,,https://modrinth.com/plugin/moonbase
+AzLink for Azuriom,azlink,1.3.13,api,,,yes,2471,,https://modrinth.com/plugin/azuriom
+Velocity - Auto Reconnect,velocityreconnect,1.1.0,proxy,,,yes,2462,294,https://modrinth.com/plugin/velocity-auto-reconnect
+ChatRegulator,chatregulator,4.2.0,api,,,yes,2454,26,https://modrinth.com/plugin/chatregulator
+VServerInfo,vserverinfo,2.2.2,api,,,yes,2381,,https://modrinth.com/plugin/vserverinfo
+Velocity Broadcast Reborn,velocitybroadcast,0.3,api,,,yes,2376,,https://modrinth.com/plugin/velocity-broadcast-reborn
+LunaticChat,lunaticchat,1.4.3,api,,,yes,2354,,https://modrinth.com/plugin/lunaticchat
+Switchboard,tatercomms,1.0.3,api,,taterlib,yes,2345,,https://modrinth.com/plugin/switchboard
+ChatHub,chathub,1.10.0,api,,,yes,2339,,https://modrinth.com/plugin/chathub
+ReferralX,referralx,2.0.3-UNIVERSAL,api,,,yes,2330,,https://modrinth.com/plugin/referralx
+vSudo,vsudo,1.0.0,api,,,yes,2316,12,https://modrinth.com/plugin/vsudo
+Bundle Crash Fix,bundlecrashfix,1.3.1,bytes,,,yes,2300,,https://modrinth.com/plugin/bundle-crash-fix
+ReportSystem,reportsystemvelocity,1.21.3+Velocity,api,,,yes,2282,,https://modrinth.com/plugin/report_system
+AxoProtectionBlock,axoprotectionblock,6.2.5,api,,,yes,2257,,https://modrinth.com/plugin/axoprotectionblock
+CleanScreenShare,cleanscreenshare,2.8.5,api,,,yes,2253,16,https://modrinth.com/plugin/cleanscreenshare
+dclink,dclink-velocity,1.4.0,api,,,yes,2227,,https://modrinth.com/plugin/dclink
+Velocity Whitelist,velocitywhitelist,1.2.8,api,,,yes,2186,69,https://modrinth.com/plugin/velocity-whitelist
+modl,modl,2.3.2,names,yes,,yes,2152,,https://modrinth.com/plugin/modl
+PackStacker,packstacker,v1.0.3,api,,,yes,2120,,https://modrinth.com/plugin/packstacker
+HuHoBot,huhobot,1.4.0,api,,,no,2107,,https://modrinth.com/plugin/huhobot
+TabTPS Enhanced,tabtps,1.6.0,api,,,yes,2099,,https://modrinth.com/plugin/tabtps-folia
+AtomGuard,atomguard-velocity,1.0.0,names,yes,,yes,2064,,https://modrinth.com/plugin/atomguard
+Brigadier Extras,brigadierextras,0.4.1,api,,,yes,2042,,https://modrinth.com/plugin/brigadierextras
+NexAuth,nexauth,1.0.0,bytes,,,yes,2041,,https://modrinth.com/plugin/nexauth
+WhitelistDb Mod,whitelistdb,1.10.0,api,,,yes,1998,,https://modrinth.com/plugin/whitelistdb-mod
+Lodeway,lodeway,2026b26,api,,,yes,1995,,https://modrinth.com/plugin/lodeway
+ChatImage,chatimage,3.0.0,api,,,yes,1994,6,https://modrinth.com/plugin/chatimage-plugin
+Snap,snap,1.3-SNAPSHOT (build 38),names,yes,,no,1962,,https://hangar.papermc.io/Phoenix616/Snap
+VelocityNavigator,velocitynavigator,4.6.1,api,,,yes,1956,53,https://modrinth.com/plugin/velocitynavigator
+EaglercraftXRewind,eaglerxrewind-1-5,1.0.3,proxy,,eaglerxserver,no,1953,,https://modrinth.com/plugin/eaglercraftxrewind
+XaerosMapPlugin,xaero-map-pl-velocity,${version},api,,,yes,1940,99,https://modrinth.com/plugin/xaerosmapplugin
+NexoProxy,nexoproxy,1.3,objects,,,yes,1898,396,https://modrinth.com/plugin/nexoproxy
+LPPronouns,lppronouns,1.0.3,api,,luckperms,yes,1897,,https://modrinth.com/plugin/lppronouns
+ReWhitelist,rewhitelist,1.0.4,api,,,yes,1892,,https://modrinth.com/plugin/rewhitelist
+Staffplus,staffplus,5.0.6,api,,,yes,1887,,https://modrinth.com/plugin/staff-plus
+PlayerBucket [MOD & PLUGIN],playerbucketvelocity,1.0-SNAPSHOT,api,,,yes,1874,,https://modrinth.com/plugin/playerbucket
+GeyserUpdater,geyserupdater,1.6.4,api,,geyser,yes,1860,66,https://modrinth.com/plugin/geyserupdater
+VelocityPing,velocityping,1.0.0,api,,,yes,1843,,https://modrinth.com/plugin/velocityping
+Discord 2FA,discord2fa,2.2.0,api,,,yes,1812,,https://modrinth.com/plugin/discord2fa
+Minekube Connect,connect,0.16.4,objects raw,,,yes,1791,,https://modrinth.com/plugin/minekube-connect
+UnSignedVelocity2,unsignedvelocity2,2.1.5,bytes login,,packetevents,yes,1718,94,https://modrinth.com/plugin/unsignedvelocity2
+GeyserPlus,geyserextras,2.2.1,api,,geyser,yes,1709,,https://modrinth.com/plugin/geyserplus
+HyacinthHello,hyacinthhello-velocity,2.4.0,api,,,yes,1701,,https://modrinth.com/plugin/hyacinth
+AuthMeVelocity LastServerAddon,authmevelocity-lastserver-addon,1.1.1,api,,authmevelocity,yes,1693,,https://modrinth.com/plugin/authmevelocity-lastserveraddon
+BuildNotifier,buildnotifiervelocity,1.0.3,api,,,yes,1689,1,https://modrinth.com/plugin/buildnotifier
+PistonQueue,pistonqueue,4.0.0,api,,,yes,1682,23,https://modrinth.com/plugin/pistonqueue
+AMOTD,amotd,1.1,api,,,yes,1674,,https://modrinth.com/plugin/amotd
+EaglerWeb,eaglerweb,1.0.1,proxy,,eaglerxserver,no,1669,,https://modrinth.com/plugin/eaglerweb
+Friends,friends,1.6.5,api,,,yes,1663,1,https://modrinth.com/plugin/friend
+monban (Whitelist),monban,3.4.0,api,,,yes,1663,4,https://modrinth.com/plugin/monban
+Play Protect,playhosting,1.7.3,proxy,,,yes,1662,,https://modrinth.com/plugin/play-protect
+SlashServer,slashserver,1.0-SNAPSHOT,api,,,yes,1658,76,https://modrinth.com/plugin/slashserver
+mars plugin,marsvelocity,1.1,api,,,yes,1656,,https://modrinth.com/plugin/marsplugin
+Starlight-Plugin,qlib-velocity,1.0,api,,,yes,1644,,https://modrinth.com/plugin/starlight-plugin
+DeathAnnouncer,deathanncouncer,2.0.0-RELEASE,api,,,yes,1636,,https://modrinth.com/plugin/deathannouncer
+ulib,ulib3,3.0.0-SNAPSHOT,proxy,,,yes,1627,,https://modrinth.com/plugin/ulib
+ANTI ADMIN ABUSE,antiadminabuse,2.0.0,api,,,yes,1612,,https://modrinth.com/plugin/anti-admin-abuse
+RocketJoin,rocketjoin,2.5,api,,,yes,1608,,https://modrinth.com/plugin/rocketjoin
+Sqrilizz's Reports,sqrilizzreports,10.0.0,api,,,yes,1605,,https://modrinth.com/plugin/sqrilizz-report
+Geo Restrict,georestrict,2.2.0,api,,,yes,1591,9,https://modrinth.com/plugin/georestrict
+LoriTime,loritimevelocity,2.3.2,api,,,yes,1562,1,https://modrinth.com/plugin/loritime
+LimboHub,limbohub,1.0.2,limbo,,limboapi,no,1557,6,https://modrinth.com/plugin/limbohub
+VelocityCoolList,velocitycoollist,2.1.0-SNAPSHOT,api,,,yes,1544,,https://modrinth.com/plugin/velocitycoollist
+OneTimePack,onetimepack,2.1,api,,,yes,1539,,https://modrinth.com/plugin/onetimepack
+IP Limit,iplimit,1.0-SNAPSHOT,api,,,yes,1516,20,https://modrinth.com/plugin/iplimit
+KillC,killc,5.1,api,,,yes,1509,,https://modrinth.com/plugin/killc
+Teams API,teamsapi,2.6.1,api,,,yes,1472,,https://modrinth.com/plugin/teams-api
+UniversalAdmin,universaladmin-velocity,2.6.0,api,,,yes,1461,,https://modrinth.com/plugin/universaladmin
+velocit,velocit,1.2-pre,names,,,yes,1447,,https://modrinth.com/plugin/velocit
+LeavePulse Agent,leavepulse-agent,0.12.3,names,yes,,yes,1441,,https://modrinth.com/plugin/leavepulse-agent
+OfflineEncryptor,offlineencryptor,2.5.2,login,,,yes,1438,28,https://modrinth.com/plugin/offlineencryptor
+DiscordIO,discordio,0.9.0,api,,,yes,1432,,https://modrinth.com/plugin/discordio
+VConsoleLinker,vconsolelinker,1.0.1,api,,,yes,1407,,https://modrinth.com/plugin/vconsolelinker
+PunishManager,punishmanager,1.4.10,api,,,yes,1396,2,https://modrinth.com/plugin/punishmanager
+Jarvis AntiVPN,jarvis,0.5.29,api,,,yes,1391,62,https://modrinth.com/plugin/jarvis-antivpn
+Liberty Voice Mute,libertyvoicemute,${version},api,,libertybans,yes,1340,,https://modrinth.com/plugin/liberty-voice-mute
+/Hub Command,hubcommand,1.3.0,api,,,yes,1338,163,https://modrinth.com/plugin/hub-command
+JustOneMore,justonemore,3.0.0,api,,,yes,1327,,https://modrinth.com/plugin/justonemore
+wAnounce,wannounce,1.1.0,api,,,yes,1290,,https://modrinth.com/plugin/wanounce
+tiAuth,tiauth,1.6.0,api,,,yes,1255,53,https://modrinth.com/plugin/tiauth
+PlumBot,plumbot,3.0.0,api,,,yes,1249,2,https://modrinth.com/plugin/plumbot
+vLobbyConnect,vlobbyconnect,2.2.0,api,,,yes,1245,27,https://modrinth.com/plugin/vlobbyconnect
+DonutQuickActions,donutquickactions,1.1,api,,,yes,1225,,https://modrinth.com/plugin/donutquickactions
+BanTools,bantools,1.4.2,api,,,no,1220,,https://modrinth.com/plugin/bantools
+PureAuth,pureauth,7.0.0,names,yes,,yes,1202,,https://modrinth.com/plugin/pureauth
+EaglerMOTD,eaglermotd-reborn,1.0.1,proxy,,eaglerxserver,no,1195,,https://modrinth.com/plugin/eaglermotd
+JanusMCD – Discord ↔ Minecraft Chat Bridge & Passwordless Auth.,janusmcd,0.3.4,api,,,yes,1192,,https://modrinth.com/plugin/janusmcd
+Staff+,staffplus,1.4.0,api,,,yes,1174,3,https://modrinth.com/plugin/staff-plus-ayosynk
+PayNow,paynow-velocity,1.0.7,api,,,yes,1173,,https://modrinth.com/plugin/paynow
+CoreChatX,corechatx,2026.3.6,api,,,yes,1164,9,https://modrinth.com/plugin/corechatx
+Velocity Friends,friends,1.4.2-SNAPSHOT-1,api,,,yes,1164,,https://modrinth.com/plugin/velocity-friends
+AntiWorldDownloader,awd,2.7.2.1,api,,,yes,1150,,https://hangar.papermc.io/DavideBlade/AntiWorldDownloader
+DiscordAuth,discordauth,0.4.1,api,,,yes,1146,,https://modrinth.com/plugin/discord-auth
+AuthX Velocity,authx,2.2.2,limbo proxy,,limboapi,no,1133,3,https://modrinth.com/plugin/authx-velocity
+HAProxyDetectorPaper,haproxydetectorvelocity,1.5,raw,,,yes,1120,,https://modrinth.com/plugin/haproxydetectorpaper
+ProxyShield,proxyshield,3.3.0-RELEASE,api,,,yes,1111,2,https://modrinth.com/plugin/proxyshield
+yunfaRemember,yunfaremember,1.1.1,api,,,yes,1093,16,https://modrinth.com/plugin/yunfaremember
+ProxyFlow - AntiVPN,proxyflow,1.4.0,api,,,yes,1091,,https://modrinth.com/plugin/proxyflow
+RMotd,rmotd,3.0,api,,,yes,1073,,https://modrinth.com/plugin/rmotd
+EaglerXPlan,eaglerxplan,1.0.1,proxy,,eaglerxserver plan,no,1072,,https://modrinth.com/plugin/eaglerxplan
+LanServers,lanservers,1.2.1,api,,,yes,1072,,https://modrinth.com/plugin/lanservers
+Discord Status Bot,discordstatusbot,3.0.1,api,,,yes,1070,,https://modrinth.com/plugin/discord-status-bot
+VanishSystem,vanishsystemvelocity,1.1.10+Velocity,api,,,yes,1065,,https://modrinth.com/plugin/vanishsystem
+OneVersionRemake,oneversionremake,3.12.0,api,,,yes,1055,12,https://modrinth.com/plugin/oneversionremake
+DiscordLink,discordlink,25.7,api,,luckperms,yes,1053,,https://modrinth.com/plugin/discordlink
+nekorelay,nekorelay,0.0.26,api,,,yes,1053,,https://modrinth.com/plugin/nekorelay
+SeleneChat,selenechat,0.2.0,api,,,yes,1046,,https://modrinth.com/plugin/selenechat
+ServerChangelogs,server-changelogs,1.2.1,bytes,,packetevents,yes,1041,,https://modrinth.com/plugin/server-changelogs
+Topaz,topaz,2.2-SNAPSHOT,api,,,yes,1034,,https://modrinth.com/plugin/topaz
+Neptune Core,neptunecore,1.2.2,api,,,yes,1024,,https://modrinth.com/plugin/neptunecore
+Impulse Server Manager,impulse,0.3.2,api,,,yes,1011,,https://modrinth.com/plugin/impulse-server-manager
+TheAPI,theapi,14.2,names,yes,,yes,1004,,https://modrinth.com/plugin/theapi
+HolaAlerts,holaalerts,1.6,api,,,yes,998,7,https://modrinth.com/plugin/holaalerts
+VelocityPlus,velocityplus,1.0,api,,,yes,997,,https://modrinth.com/plugin/velocityplus
+WorldEditSync,worldeditsync,0.0.6,api,,,yes,989,,https://modrinth.com/plugin/worldeditsync
+Skcrew,skcrew,4.4.2,api,,,yes,981,,https://modrinth.com/plugin/skcrew
+CrazyMotd,crazymotd,1.0.1,api,,,no,976,3,https://modrinth.com/plugin/crazymotd
+ErrorGetter,errorgetter,1.0.0-SNAPSHOT,api,,,yes,967,,https://modrinth.com/plugin/errorgetter
+ProxyUtils,proxyutils,0.3.0,api,,,no,966,4,https://modrinth.com/plugin/proxyutils
+redirect-players,redirect-players,1.1.1,objects,,,yes,961,8,https://modrinth.com/plugin/redirect-players
+Velocity Carbon Discord,velocitycarbondiscord,2.1.1,api,,carbonchat miniplaceholders,yes,959,,https://modrinth.com/plugin/velocity-carbon-discord
+Reworked TPA,reworked-tpa,3.2.0,api,,,yes,955,,https://modrinth.com/plugin/reworked-tpa
+CraftersStaff,craftersstaff,3.9,names,yes,craftersgate,no,954,,https://modrinth.com/plugin/craftersstaff
+LoginPhaseProxy,loginphaseproxy,1.0.0,objects login,,,yes,918,53,https://modrinth.com/plugin/loginphaseproxy
+Origami,origami,1.0.1,api,,,yes,896,,https://modrinth.com/plugin/origami
+BeastTokensProxy,beasttokensvelocity,4.3.13,api,,,yes,889,,https://modrinth.com/plugin/beasttokensproxy
+HubCommandPlugin,hubcommandplugin,1.2.0,api,,,yes,887,,https://modrinth.com/plugin/hubcommandplugin
+Velocity Server Aliases,velocity-aliases,1.0.0,api,,,yes,873,,https://modrinth.com/plugin/velocity-server-aliases
+GeyserExtras_CN,geyserextras,1.21.1-v1.1.4,api,,,yes,872,,https://modrinth.com/plugin/geyserextras_cn
+StaffHelp,staffhelp,2.2,api,,,yes,872,,https://modrinth.com/plugin/staffhelp
+CatKits,catkits,1.0.1,api,,,yes,871,,https://modrinth.com/plugin/catkits
+PterodactylPowerAction,pterodactyl_power_action,1.8.0-SNAPSHOT,api,,,no,853,,https://modrinth.com/plugin/pterodactylpoweraction
+BungeeTP,velocitytp,1.0.4,api,,,yes,850,12,https://hangar.papermc.io/SavageDev/BungeeTP
+Velocity Friends,velocityfriends,1.5,api,,,yes,848,,https://modrinth.com/plugin/velocityfriends
+Dynamic RP,dynamicrp-velocity,1.3,api,,,yes,843,,https://modrinth.com/plugin/dynamic-rp
+InvSeparate,invseparate,1.0.0,api,,,yes,843,,https://modrinth.com/plugin/invseparate
+RediVelocity,redivelocity,2.5.1,names,,,yes,840,16,https://modrinth.com/plugin/redivelocity
+JSMySQLFix,aa_jsmysqlfix,1.2.0,api,,,yes,826,,https://modrinth.com/plugin/mysqlfix
+JoinCommands,join_commands,3.1.0.120,api,,,yes,823,,https://hangar.papermc.io/SirBlobman/JoinCommands
+VoteSpeed,votespeed,1.0.1,api,,,yes,806,,https://modrinth.com/plugin/votespeed
+PlayerServers,playerservers,2.1.0,api,,,yes,805,,https://modrinth.com/plugin/playerservers
+MOTD,motd,1.3-hotfix,api,,,yes,793,,https://modrinth.com/plugin/spritemotd
+True Proxy Send Command,tpsc,1.0,api,,,yes,791,,https://modrinth.com/plugin/true-proxy-send-command
+MatrixColorAPI,,1.0.6,api,,,yes,790,,https://modrinth.com/plugin/matrixcolorapi
+zMDisguise,zmdisguise,1.1.0,api,,,yes,788,,https://modrinth.com/plugin/zmdisguise
+VelocityBlockVersion,velocityblockversion,1.0.10,api,,,yes,787,26,https://modrinth.com/plugin/velocityblockversion
+EpicGuardPlus,epicguardplus,1.0.1,api,,,yes,779,,https://modrinth.com/plugin/epicguardplus
+OriginBlacklist,originblacklist,2.0.10,proxy,,eaglerxserver,no,779,2,https://modrinth.com/plugin/originblacklist
+DiscordGate,discordgate,1.5.4,api,,,yes,776,,https://modrinth.com/plugin/discordgate
+Kuvel,kuvel,3.1.0-alpha.5,api,,,yes,776,,https://modrinth.com/plugin/kuvel
+Discord Chat Logger,discordchatlogger,2.0.0,api,,,yes,775,,https://modrinth.com/plugin/enzonic-discord-chat-logger
+resource-pack-loader,resource-pack-loader,1.3.2,api,,,yes,769,4,https://modrinth.com/plugin/resource-pack-loader
+TeleHop,telehop-velocity,4.2.0,api,,,yes,756,,https://modrinth.com/plugin/telehop
+Vitelist,vitelist,2.0,api,,,yes,755,3,https://modrinth.com/plugin/vitelist
+Velocity Server Switcher,serverswitcher,1.2.2,api,,,yes,747,,https://modrinth.com/plugin/velocityseverswitcher
+EpicLogin,epiclogin,Experimental-1,api,,,yes,743,,https://modrinth.com/plugin/epiclogin
+StaffChat,staffchat,1.2.0-Release-Candidate-2,api,,,yes,734,,https://modrinth.com/plugin/velocity-staffchat
+Essential-PlayerInfo,essential-info,3.0.1,api,,,yes,725,,https://modrinth.com/plugin/essential-playerinfo
+Prism Perms,prismperms,0.3.0-beta,api,,,yes,721,,https://modrinth.com/plugin/prismperms
+UniversalPluginUpdater,universalpluginupdater,1.3.1,api,,,yes,721,,https://modrinth.com/plugin/upu
+Velocity Docker Integration,velocity-docker,,api,,,yes,718,,https://modrinth.com/plugin/vdi
+VaultMT,vaultmt,1.2.0,api,,,yes,692,,https://modrinth.com/plugin/vaultmt
+BungeeUtilisalsX,bungeeutilisalsx,2.4.6,names,yes,,yes,681,3,https://modrinth.com/plugin/bungeeutilisalsx
+TrustVelocityMOTD,trustvelocitymotd,1.0,api,,,yes,673,,https://modrinth.com/plugin/trustvelocitymotd
+MagicUtils,magicutils,1.28.0+java25,names,yes,,yes,666,,https://modrinth.com/plugin/magicutils
+DynamicPlayerCount,dynamicplayercount,1.0,api,,,yes,664,,https://modrinth.com/plugin/dynamic-player-count
+ZStaffChatPro,zstaffchatpro,1.2.1,api,,,yes,664,,https://modrinth.com/plugin/zstaffchatpro
+xMotd,xmotd-vs,v1.0.7,api,,,yes,656,,https://modrinth.com/plugin/xmotd
+AutoModpack Velocity,automodpack_velocity,1.0.0,objects login,,loginphaseproxy,yes,639,41,https://modrinth.com/plugin/automodpackvelocity
+Dimension Bridge,dimensionbridge,1.2.2,api,,,yes,637,,https://modrinth.com/plugin/dimension-bridge
+SolverMOTD,solvermotd,1.2.2-SNAPSHOT,api,,,no,634,,https://modrinth.com/plugin/solvermotd
+Velocity-Chat,velocity-chat,2.3.1,api,,,yes,628,,https://modrinth.com/plugin/velocity-chat
+message,message,1.4.0-c7747e3-SNAPSHOT,api,,,no,624,8,https://hangar.papermc.io/OskarsMC-Plugins/message
+VelocityVersionBouncer,velocityversionbouncer,2.1.0-release,api,,,yes,622,,https://modrinth.com/plugin/velocityversionbouncer
+LevelPoints,levelpoints,1.0,api,,,yes,621,,https://modrinth.com/plugin/levelpoints
+StatusPing,statusping,3.0.0,api,,,yes,620,,https://modrinth.com/plugin/statusping
+VPacketLogger,vpacketlogger,1.0.0,objects,,vpacketevents,yes,619,,https://modrinth.com/plugin/vpacketlogger
+Anti-VPN,antivpn,1.0.0,api,,,no,611,,https://modrinth.com/plugin/anti-vpn
+NCL Skins Plugin,nclskins-plugin,1.2.0.5,api,,,yes,611,,https://modrinth.com/plugin/nclskins-plugin
+EmpireBan,empireban,1.5.1-RELEASE,api,,,yes,610,,https://modrinth.com/plugin/empireban
+Necrify,necrify,1.2.7,api,,,yes,609,,https://modrinth.com/plugin/necrify
+TumiTranslator,tumitranslator,2.0.0,api,,miniplaceholders,yes,604,,https://modrinth.com/plugin/tumitranslator
+Sentinel,sentinel,1.0.0,api,,,yes,602,,https://modrinth.com/plugin/sentinel-link
+ServerLinks,serverlinks,1.1.1,api,,,yes,590,,https://modrinth.com/plugin/serverlinksplugin
+send,send,3.0.0,api,,,yes,588,17,https://hangar.papermc.io/OskarsMC-Plugins/send
+TG-MOTD,tgmotd,1.0.1,api,,,yes,588,,https://modrinth.com/plugin/tg-motd
+velocity-lobby-command,velocity-lobby-command,1.2.1,api,,,yes,585,,https://hangar.papermc.io/Jannik-Schroeder/velocity-lobby-command
+Judicator,judicator,2.0.0,api,,,yes,576,4,https://modrinth.com/plugin/judicator
+ChatClear,chatclear,2.0.0,api,,,yes,572,,https://modrinth.com/plugin/chat-clear
+DynamicDNS,dynamicdns,2.2,api,,,yes,572,1,https://modrinth.com/plugin/dynamicdns
+Simple Reconnect,reconnect,1.1.0,api,,,no,572,56,https://modrinth.com/plugin/simple-reconnect
+SnowReports,snowreports,1.0.0,api,,,yes,571,,https://modrinth.com/plugin/snowreports
+kAuth,limboauth,1.6,api,,,yes,569,12,https://modrinth.com/plugin/kauth
+ChatPatcher,chatpatcher,1.0.6,proxy,,,yes,563,,https://modrinth.com/plugin/chatpatcher
+AuryxCore,auryxcore,1.0.0-SNAPSHOT,api,,,yes,558,,https://modrinth.com/plugin/auryxcore
+ServerControl,servercontrol,1.0.0-SNAPSHOT,api,,,yes,558,,https://modrinth.com/plugin/server-control
+VelocityUtils,velocity-utils,1.2.0,api,,,yes,557,34,https://modrinth.com/plugin/velocityutils
+CommandGuard,commandguard,2026.12.2,names,yes,,yes,555,2,https://modrinth.com/plugin/commandguard
+hostprofiles,hostprofiles,0.1.3,api,,,yes,553,,https://modrinth.com/plugin/hostprofiles
+Basic Server Mod Lists,basicservermodlists,1.0.1,api,,,yes,552,,https://modrinth.com/plugin/basic-server-mod-lists
+AdvancedMOTD,advancedmotd,1.0.0,api,,,yes,550,,https://modrinth.com/plugin/advancedmotd
+UserLoginProxy,userloginproxy,1.0.1,api,,,yes,544,,https://modrinth.com/plugin/userloginproxy
+ProxyPartyZ,velocityparty,1.1,api,,,yes,542,,https://modrinth.com/plugin/proxypartyz
+MiniPlaceholders PremiumVanish Expansion,miniplaceholders-premiumvanish-expansion,2.0.0,api,,miniplaceholders premiumvanish,yes,535,,https://modrinth.com/plugin/premiumvanish-expansion
+ChatTools,chattools,1.4-SNAPSHOT,api,,,yes,534,,https://modrinth.com/plugin/chattools
+CrossChat,crosschat,2.0.0,api,,,yes,534,,https://modrinth.com/plugin/crosschat
+Velocity to Discord,mc-vtod,1.2.0,api,,,yes,532,,https://modrinth.com/plugin/vtod
+MHDF-Tools,mhdf-tools-velocity,3.0.0,api,,,yes,530,,https://modrinth.com/plugin/mhdf-tools
+Maintenance Pro,maintenance,5.0.0-SNAPSHOT,api,,,no,528,,https://modrinth.com/plugin/maintenance-pro
+hud's chat formatting,hudschatformatting,1.0.0-velocity,api,,,yes,520,,https://modrinth.com/plugin/huds-chat-formatting
+v4Guard Anti VPN,v4guard-plugin,3.2.0,names,,,yes,518,166,https://modrinth.com/plugin/v4guard
+Proxy Announcer,velocityannounce,1.0.0,api,,,yes,518,,https://modrinth.com/plugin/proxy-announcer
+VelocityTransfer,proxytransfer,1.0,api,,,yes,517,,https://modrinth.com/plugin/velocitytransfer
+AdvancedPlayerList,advancedplayerlistbridge,1.3.1,api,,,yes,514,,https://modrinth.com/plugin/advancedplayerlist
+Votify,votify,1.2.1,api,,,yes,514,2,https://modrinth.com/plugin/votify
+CloudCore,cloudcore,1.1.0,api,,,yes,511,1,https://modrinth.com/plugin/cloudcore
+Conduit,conduit-velocity,1.1.0,api,,,yes,510,,https://modrinth.com/plugin/conduit-connect
+RewardsX,rewardsx,2026.05.09,api,,,yes,510,,https://modrinth.com/plugin/rewardsx
+ExJoin,exjoin,4.0.0,api,,,yes,501,,https://modrinth.com/plugin/exjoin
+VPlayerLimit,vplayerlimit,1.0.0,api,,,yes,500,,https://modrinth.com/plugin/vplayerlimit
+Personalized Favicon,personalizedfavicon,3.0.2-e926196,api,,,yes,495,1,https://modrinth.com/plugin/personalized-favicon
+VPNGuard,vpnguard,1.4.1,api,,,yes,492,,https://modrinth.com/plugin/vpnguard
+Proxy-Utils,proxy-utils,1.2.0,api,,,no,491,,https://modrinth.com/plugin/proxy-utils
+Serversentials,serversentials,2.2,api,,,yes,489,,https://modrinth.com/plugin/serversentials
+BetterLANBroadcaster X,betterlanbroadcasterx,2.4.2,api,,,yes,487,1,https://modrinth.com/plugin/betterlanbroadcaster-x
+SpeedTab,speedtab,0.0.4-SNAPSHOT,api,,,yes,487,,https://modrinth.com/plugin/speedtab
+Corex,corex,1.0-SNAPSHOT,api,,,yes,486,,https://modrinth.com/plugin/corex
+PrivateMessages,privatemessages,3.2,api,,,yes,482,12,https://modrinth.com/plugin/privatemessages
+FallBackRouter,fallbackrouter,1.5,api,,,yes,479,,https://modrinth.com/plugin/fallbackrouter
+ChatSystem,chatsystemvelocity,1.3.9+Velocity,api,,,yes,476,,https://modrinth.com/plugin/chatsystem
+NetwatchZ,netwatchz,1.0.0,api,,,yes,476,,https://modrinth.com/plugin/netwatchz
+Subdomain Manager,subdomain-manager,1.0.0,api,,,yes,474,,https://modrinth.com/plugin/subdomain-manager
+Blossom,blossom,-SNAPSHOT,objects,,,yes,473,,https://modrinth.com/plugin/blossomguard
+AutoStopper,autostopper,3.0.2,api,,,yes,467,,https://modrinth.com/plugin/autostopper
+Velocity Commands,velocitycommands,1.0,api,,,no,465,,https://modrinth.com/plugin/velocitycommands
+SimpleLimbo,simplelimbo,1.0.0,limbo,,limboapi,no,461,,https://modrinth.com/plugin/simplelimbo
+BungeeCommandLimiter,bungeecommandlimiter,1.1-SNAPSHOT,api,,,yes,456,9,https://modrinth.com/plugin/bungeecommandlimiter
+Simple Lobby Proxy,lobbyplugin,1.0,api,,,yes,456,,https://modrinth.com/plugin/simple-lobby-proxy
+MineSentry,minesentry,1.4.0,api,,,yes,453,,https://modrinth.com/plugin/minesentry
+SocialFire,socialfire,1.4,api,,,yes,452,1,https://modrinth.com/plugin/socialfire
+StaffActivityMonitor,staff_activity_monitor,1.0.0,api,,,yes,451,,https://modrinth.com/plugin/staffactivitymonitor
+Rememberme,rememberme,1.1,api,,,yes,448,,https://modrinth.com/plugin/rememberme
+ProxyOnlineLinker,proxyonlinelinker,1.0,api,,,yes,446,,https://modrinth.com/plugin/proxyonlinelinker
+ProxyAnnounce,proxyannounce,1.0.0,api,,,yes,445,,https://modrinth.com/plugin/proxyannounce
+VyHub,vyhub,1.5.1,api,,,yes,439,,https://modrinth.com/plugin/vyhub
+MineAds Monitor,mineadsmonitor,1.0.3,api,,,yes,437,,https://modrinth.com/plugin/mineads-monitor
+STFU,stfu,1.1,api,,,yes,429,,https://modrinth.com/plugin/stfu-velocity
+CyAnnouncer,cyannouncervelocity,1.0.2,api,,,yes,425,6,https://modrinth.com/plugin/cyannouncer
+LastLoginAPI,lastloginapi,1.7.4,api,,,no,424,26,https://hangar.papermc.io/AlessioDP/LastLoginAPI
+justcaptcha,prostocaptcha,3.0.0,objects login limbo,,limboapi,no,423,,https://modrinth.com/plugin/justcaptcha
+BungeeCommands,bungeecommands,1.4,api,,,yes,421,,https://modrinth.com/plugin/bungeecommands
+Velocity-CommandLimiter,command-limiter,1.0.0,api,,,yes,418,,https://modrinth.com/plugin/velocity-commandlimiter
+LibertyVoiceBans,libertyvoicebans,1.0,api,,libertybans,yes,418,,https://modrinth.com/plugin/libertyvoicebans
+LimboAutoServer,limboautoserver,1.0.0-beta.1,limbo,,limboapi,no,418,,https://modrinth.com/plugin/limboautoserver
+MultiProxySync,multiproxysync,2.3.0,api,,,yes,418,28,https://modrinth.com/plugin/multiproxysync
+ServerShout,servershout,2.2.0,api,,,yes,416,33,https://modrinth.com/plugin/servershout
+WorldCaster,worldcastervelocity,1.0.5,bytes,,worldchatter,yes,415,,https://modrinth.com/plugin/worldcaster
+VelocityTelegramBridge,velocity-telegram-bridge,1.1.2,api,,,yes,414,,https://modrinth.com/plugin/velocitytelegrambridge
+BneHomes,bnehomes,1.0.0,api,,,yes,409,,https://modrinth.com/plugin/bnehomes
+BlockMessage,blockmessage,1.2.1,api,,,no,406,,https://modrinth.com/plugin/blockmessage
+KibbleCommands,kibblecommands,2.1.0,api,,,yes,406,,https://modrinth.com/plugin/kibblecommands
+MCrosAuthRegister,mcrosauthregister,2.0,api,,,yes,406,,https://modrinth.com/plugin/mcrosauthregister
+VelocitySlots,velocityslots,1.0.3,api,,,yes,405,,https://modrinth.com/plugin/velocityslots
+BackyardBan,backyardban,1.1.1,api,,,yes,404,,https://modrinth.com/plugin/backyardban
+Catalog,catalog,1.0.0-beta.2,api,,,yes,404,2,https://modrinth.com/plugin/catalog
+VanishBridge,vanishbridge,1.0.0,api,,,yes,404,,https://modrinth.com/plugin/vanishbridge
+ProxyCommandBridge,pcb,1.1,api,,,yes,402,,https://modrinth.com/plugin/proxycommandbridge
+MultiLogin Compat Mod,multilogin-auth-compat,1.0.0,names,,,yes,400,,https://modrinth.com/plugin/multilogin-compat-mod
+LightningUtils,lightningutils,1.0.4,names,yes,,yes,399,4,https://modrinth.com/plugin/lightningutils
+VelocityFailover,velocityfailover,2.0,api,,,yes,399,,https://modrinth.com/plugin/velocityfailover
+FlectoneGrowth,flectonegrowth,0.8.0,api,,,yes,398,,https://modrinth.com/plugin/flectonegrowth
+MCLocalAuth,mclocalauth,1.5.0,api,,,yes,398,,https://modrinth.com/plugin/mclocalauth
+ProxyAnalytics,proxyanalytics,1.0.0,api,,,yes,398,,https://modrinth.com/plugin/proxyanalytics
+Unplugged AFK,unplugged-afk,0.7.2,proxy,,,yes,398,,https://modrinth.com/plugin/unplugged-afk-paper
+Velocity Redis Whitelist,velocity-redis-whitelist,0.1.0-SNAPSHOT,api,,,yes,396,,https://modrinth.com/plugin/velocity-redis-whitelist
+MiguLoginNext,libreloginnext,0.25.1,bytes,,,yes,395,8,https://modrinth.com/plugin/libreloginnext
+TelegramLogger,telegram-logger,,api,,,yes,392,,https://modrinth.com/plugin/telegramlogger
+Axior,axior,1.01.1,api,,,yes,391,,https://modrinth.com/plugin/axior
+PluginPulse,pluginpulse,0.13.0,api,,,yes,388,,https://modrinth.com/plugin/pluginpulse
+Velocity Vanish,velocityvanish,1.0.0,api,,,yes,388,,https://modrinth.com/plugin/velocity-vanish
+BungeeBark,bungeebark,0.0.2,api,,,yes,384,,https://modrinth.com/plugin/bungeebark
+Simple_Login,simplelogin,1.2.0,api,,,yes,383,,https://modrinth.com/plugin/simple_login
+Advanced Reports,advancedreports-velocity,2.0.0,api,,,yes,381,3,https://modrinth.com/plugin/advancedreport
+SpicyAzisaBan,spicyazisaban,2.0.0-dev-8d2b31d,api,,,yes,375,,https://modrinth.com/plugin/spicyazisaban
+Chattr,chattr,1.1.0,api,,,yes,374,6,https://modrinth.com/plugin/chattr
+PluginVersions,pluginversions,1.3.5,api,,,yes,369,5,https://hangar.papermc.io/SlimeDog/PluginVersions
+Admin Password,adminpassword,1.0.0,api,,,yes,367,,https://modrinth.com/plugin/admin-password
+IP Ban Plugin,ipbanplugin,1.0.1,api,,,yes,367,5,https://modrinth.com/plugin/ip-ban-plugin
+Domain Router,domainrouter,1.3.2,api,,,yes,366,7,https://modrinth.com/plugin/domain-router
+NefactScripted (Add-On),nefactscripted-velocity,1.0,api,,,yes,364,,https://modrinth.com/plugin/nefactscripted-add-on
+FlowGate Lite,flowgate-lite,1.0.9,api,,,yes,360,,https://modrinth.com/plugin/flowgate-lite
+FoxCore,foxcorevelocity,1.0.1,api,,,yes,359,,https://modrinth.com/plugin/foxcore
+chatlog,chatlog,1.0.5,api,,,yes,357,1,https://modrinth.com/plugin/chatlog
+Persistent Server,velocitypersistentserver,0.1.0-SNAPSHOT,api,,,yes,355,,https://modrinth.com/plugin/persistent-server
+VelocityShield,velocityshield,1.4.0,api,,,yes,354,14,https://modrinth.com/plugin/velocityshield
+Velocity Server Manager,velocityservermanager,1.0,api,,,yes,353,,https://modrinth.com/plugin/velocity-server-manager
+vHubs,vhubs,1.0.0+6542dca-dev,api,,,yes,353,7,https://modrinth.com/plugin/vhubs
+Lock & Key,keyndlock,1.1.0,api,,,yes,352,,https://modrinth.com/plugin/lockndkey
+SimpleKiss,simplekiss,1.3.0,api,,,yes,352,,https://modrinth.com/plugin/simplekiss
+CloudUtilities,cloudutilities,2.0.0,api,,cloudcore,yes,351,1,https://modrinth.com/plugin/cloudutilities
+One For All Snitch,oneforallvelocitykick,1.0.4,api,,,yes,348,,https://modrinth.com/plugin/one-for-all-snitch
+RoleLink,rolelink,1.1.4,names,,luckperms,yes,348,,https://modrinth.com/plugin/rolelink
+Velocity Discord,velocitydiscord,1.0.3,api,,,yes,347,7,https://modrinth.com/plugin/discordvelocity
+MinePanel - Server Analytics,minepanel,3.0.0,api,,,yes,346,,https://modrinth.com/plugin/minepanel-server-analytics
+Server Launch System Lite,sls-lite,0.1.0-rc.2.3,api,,,yes,346,,https://modrinth.com/plugin/sls-lite
+Command Passthrough,command_passthrough,1.0.2,api,,,yes,345,,https://modrinth.com/plugin/command-passthrough
+VelocityPlayerList,velocityplayerlist,1.0.1,api,,,yes,344,6,https://modrinth.com/plugin/velocityplayerlist
+AutoStartStop,autostartstop,1.1.0,api,,,yes,343,43,https://modrinth.com/plugin/autostartstop
+ConditionalActions,cabridge,1.6.7,api,,,yes,343,,https://modrinth.com/plugin/conditionalactions
+HubTools,hubtools,1.2.0,api,,,yes,342,,https://modrinth.com/plugin/hubtools
+VelocityWelcomeX,velocitywelcome,1.0.0,api,,,yes,338,,https://modrinth.com/plugin/velocitywelcomex
+NullBrand,nullbrand,2.0.3,api,,,yes,331,,https://modrinth.com/plugin/nullbrand
+VUpTime,velocityuptime,1.0.0,api,,,yes,331,,https://modrinth.com/plugin/vuptime
+Calculator,calculator,3.0.0.0,api,,,no,327,,https://modrinth.com/plugin/calculator
+OpenQQAuth,openqqauth,1.0.0-SNAPSHOT,api,,,yes,327,,https://modrinth.com/plugin/openqqauth
+staffprofiles,staffprofiles,1.0.0,api,,luckperms,yes,327,,https://modrinth.com/plugin/staffprofiles
+VelocityDiscordLink,velocitydiscordlink,1.0-SNAPSHOT,api,,,yes,325,,https://modrinth.com/plugin/velocitydiscordlink
+PvPIndex Battles,pvpindex-proxy,1.0.5,api,,,yes,324,,https://modrinth.com/plugin/pvpindex-battles
+ShortCMD,shortcmd,1.3,api,,,yes,324,,https://modrinth.com/plugin/shortcmd
+SevoQueue,sevoqueue,1.1.2,api,,,yes,323,4,https://modrinth.com/plugin/sevoqueue
+miskaa's antiVPN,antivpn,0.0.4-BETA,api,,,yes,322,,https://modrinth.com/plugin/miskaas-antivpn
+VPingHost,vpinghost,1.0.0,api,,,yes,321,,https://modrinth.com/plugin/vpinghost
+RessourcePackManager,ressourcepackmanagervelocity,1.1,raw,,,yes,320,,https://modrinth.com/plugin/kl_rpm
+Carbon Plugin,carbonplugin,$version,api,,,yes,319,,https://modrinth.com/plugin/carbon-plugin
+Harbour,harbour,1.0.0,api,,,yes,317,,https://modrinth.com/plugin/harbour
+Solver,solverproxy,0.10.2,api,,,yes,317,,https://modrinth.com/plugin/solver
+AsnBlacklist,asn-blacklist,1.0.0,api,,,yes,316,,https://modrinth.com/plugin/asnblacklist
+Backend-Redirect,backendredirect,1.0,api,,,yes,314,7,https://modrinth.com/plugin/backend-redirect
+LavaNotify,lava-notify,1.1.2,api,,,yes,314,,https://modrinth.com/plugin/lavanotify
+Velocity Parties,velocityparties,1.0,api,,,yes,314,,https://modrinth.com/plugin/velocityparties
+BucketMute,bucketmute,1.0.0-de47fc1,api,,voicechat luckperms,yes,312,,https://modrinth.com/plugin/bucketmute
+vLink,vlink,1.0.4,api,,luckperms,yes,308,6,https://modrinth.com/plugin/vlink
+AdventureKt,adventurekt,2.1.1,api,,,yes,307,,https://modrinth.com/plugin/adventurekt
+Vystorm-Core,vystorm_core,0.53.0-Vystorm-Core-26.2,api,,,yes,307,,https://hangar.papermc.io/Vystorm/Vystorm-Core
+WingAuth,wingauth,2.0.4-SNAPSHOT (git-local),objects login limbo,,,yes,303,,https://modrinth.com/plugin/wingauth
+Cordcraft,cordcraft,0.2,api,,,yes,301,,https://modrinth.com/plugin/cordcraft
+RSwitch,rswitch,1.6-RELEASE,api,,,yes,299,,https://hangar.papermc.io/Redactado/RSwitch
+Gradeway,gradeway,0.6.0,api,,,yes,298,,https://modrinth.com/plugin/gradeway
+WebSenderReloaded,websender,1.5.4,api,,,yes,298,,https://modrinth.com/plugin/websender-reloaded
+VelocityPersistent,persistentserver2_0,1.0-SNAPSHOT,api,,,yes,297,,https://modrinth.com/plugin/velocitypersistent
+StaffChatVelocity,staffchatvelocity,1.0-SNAPSHOT,api,,,yes,297,,https://modrinth.com/plugin/staffchatvelocity
+KickAFK,kickafk,1.0.0,api,,,yes,294,,https://modrinth.com/plugin/kickafk
+LimboManager,limbomanager,1.0-BETA,bytes limbo,,limboapi packetevents,no,292,,https://modrinth.com/plugin/limbomanager
+mBans,mbans-velocity,1.0.0,api,,,yes,291,,https://modrinth.com/plugin/mbans
+uxmEssentials Velocity,uxmessentials-velocity,0.10.1,api,,,yes,290,,https://modrinth.com/plugin/uxmessentials-velocity
+DisBot,disbot,0.1,api,,,yes,288,,https://modrinth.com/plugin/disbot
+EzHub,ezhub,1.0.1,api,,,yes,284,,https://modrinth.com/plugin/ezhub
+KotKit,kotkit,1.0.2,api,,,yes,283,,https://modrinth.com/plugin/kotkit
+LiteBans Discord Bridge,litebansdiscordbridge,2.1.0,api,,litebans,yes,283,,https://modrinth.com/plugin/litebansdiscordbridge
+polocloud-hub,polocloud-hub,3.0.0-pre.6-SNAPSHOT,api,,,yes,280,1,https://modrinth.com/plugin/polocloud-hub
+Shardplex MOTD,shardplexmotd,1.1,api,,,no,280,,https://modrinth.com/plugin/shardplexmotd
+SlashServer Reloaded,slashserver-reloaded,1.1.0,api,,,yes,279,,https://modrinth.com/plugin/slashserver-reloaded
+Velocity-Report,velocity-report,2.5.1,api,,,yes,276,,https://modrinth.com/plugin/velocity-report
+SendHub,sendhub,1.0,api,,,yes,274,,https://modrinth.com/plugin/sendhub
+OriginGate,origingate,1.2.1,api,,,yes,273,2,https://modrinth.com/plugin/origingate
+MoMoTextFilter,momotextfilter,2.0.5,api,,,yes,271,1,https://modrinth.com/plugin/mmctf
+NetworkSecurity,securitynetwork,2.0.2v,api,,,yes,271,,https://modrinth.com/plugin/networksecurity
+Nexora Teams,nexorateams,1.0.0,api,,,yes,269,,https://modrinth.com/plugin/nexora-teams
+UDPortals,udportals,1.0.0,api,,,yes,268,,https://modrinth.com/plugin/udportals
+AutoVMessages,autovmessages,v1.0.0-SNAPSHOT,api,,,yes,267,,https://modrinth.com/plugin/autovmessages
+ThemisToProxy,themistoproxy,1.0.1,api,,,yes,267,,https://modrinth.com/plugin/themistoproxy
+(FPP) TAB Bridge,fppdbtab,1.0.0,api,,,yes,266,,https://modrinth.com/plugin/fpp-tab-bridge
+Wallrun,wallrun,1.0-SNAPSHOT,api,,,yes,266,,https://modrinth.com/plugin/wallrun
+SignalsLib,signalslib,0.2.4-SNAPSHOT,api,,,yes,265,,https://modrinth.com/plugin/signalslib
+WebConsoleServer,webconsoleserver,1.0,api,,,yes,265,,https://modrinth.com/plugin/webconsoleserver
+beacon,beacon,1.0.0,api,,,yes,264,,https://modrinth.com/plugin/beacon
+Version Separator,version-separator,0.1,api,,,yes,262,,https://modrinth.com/plugin/version-separator
+BMSProxyCore,bmsproxycore,1.0.2,api,,,yes,261,,https://modrinth.com/plugin/bmsproxycore
+MySQLWhitelistVelocity,mysqlwhitelistvelocity,1.2.0,api,,,yes,260,2,https://modrinth.com/plugin/mysqlwhitelistvelocity
+ChatX,chatx,1.2.2,bytes,,,yes,258,,https://modrinth.com/plugin/chatx-velocity
+Inviteme,inviteme,26.12.12.0,api,,,yes,258,,https://modrinth.com/plugin/inviteme
+CobbleTrivia,cobbletrivia,1.4.0,api,,,yes,256,,https://modrinth.com/plugin/cobbletrivia
+McLinuxBridge (MCLB),mclinuxbridge,1.1.0,api,,,yes,255,,https://modrinth.com/plugin/mclinuxbridge
+LimboQueue-reloaded,limboqueue,1.0.1,limbo,,limboapi,no,253,,https://modrinth.com/plugin/limboqueue-reloaded
+ResidenceBridge,residencebridge-velocity,1.2.4,api,,,yes,253,,https://modrinth.com/plugin/residencebridge
+RxNoBots,rxnobots,1.1.1,limbo,,limboapi,no,252,5,https://modrinth.com/plugin/rxnobots
+TartanMsg,tartanmsg,2.0.0,api,,,yes,251,,https://modrinth.com/plugin/tartanmsg
+VelocityChatClear,velocityclearchat,1.0.1,api,,,yes,251,,https://modrinth.com/plugin/vcc
+Identica,identica,3.0.1,api,,,yes,249,3,https://modrinth.com/plugin/identica
+Link,link,1.0.4,api,,,yes,249,,https://modrinth.com/plugin/linking
+ProxyWhitelist,whitelist,0.1,api,,,yes,249,,https://modrinth.com/plugin/proxywhitelist
+polocloud-proxy,polocloud-proxy,3.0.0-pre.6-SNAPSHOT,api,,,yes,247,4,https://modrinth.com/plugin/polocloud-proxy
+Recon,recon,1.3-SNAPSHOT,api,,,yes,246,,https://modrinth.com/plugin/recon
+ServerJoinPerms,serverjoinperms,1.0-ALPHA,api,,,yes,246,,https://modrinth.com/plugin/serverjoinperms
+AccountLocker,accountlocker,1.0-Alpha,api,,,yes,245,,https://modrinth.com/plugin/accountlocker
+Bots4Velo,bots4velo,3.0.8,api,,,yes,244,,https://modrinth.com/plugin/bots4velo
+ProxyKick,proxykick,1.3.1,api,,,yes,244,,https://modrinth.com/plugin/proxykick
+LiveMotdManager,livemotdmanager,1.0,api,,,yes,242,,https://modrinth.com/plugin/livemotdmanager
+ProxyPlayerNotify,proxyplayernotify,2.5.0,api,,,yes,242,35,https://modrinth.com/plugin/proxyplayernotify
+SimplyPerms,simplyperms,1.0,api,,,yes,241,,https://hangar.papermc.io/SimplyVanilla/SimplyPerms
+PAL Proxy - Addon,pal-proxy,0.1.7,api,,,yes,239,2,https://modrinth.com/plugin/pal-proxy-addon
+HidedCommands,hidecommands,1.1.0,names,yes,,yes,238,,https://modrinth.com/plugin/hidedcommands
+PicoLimboBridge,picolimbobridge,1.1.1,api,,,yes,237,,https://modrinth.com/plugin/picolimbobridge
+YetAnotherWhitelistPlugin (YAWL),yetanotherwhitelistplugin,1.2,api,,,yes,237,,https://modrinth.com/plugin/yawl
+Velobby,velobby,26.3,api,,,yes,236,,https://modrinth.com/plugin/velobby
+TradeShelves,tradeshelves,1.0.6,api,,,yes,233,,https://modrinth.com/plugin/tradeshelves
+KnownPacksFix,knownpacksfix,1.2.2,names,,,yes,232,,https://modrinth.com/plugin/knownpacksfix
+polocloud-notify,polocloud-notify,3.0.0-pre.6-SNAPSHOT,api,,,yes,231,,https://modrinth.com/plugin/polocloud-notify
+HolaAntiSpam,holaantispam,1.0.2,api,,,yes,230,,https://modrinth.com/plugin/holaantispam
+VelocityQueue,velocityqueue,1.1.1,api,,,yes,230,,https://modrinth.com/plugin/velocityqueue
+CrossHomes,crosshome,1.3.5,api,,,yes,228,,https://modrinth.com/plugin/crosshomes
+NamelessIPLogger,namelessiplogger,0.0.6,api,,,yes,228,,https://modrinth.com/plugin/namelessiplogger
+SimpleVelocityTools,simplevelocitytools,1.0.0,api,,,yes,228,,https://modrinth.com/plugin/simplevelocitytools
+GetLogs,getlogs-velocity,1.0.2-SNAPSHOT,api,,,yes,227,,https://modrinth.com/plugin/getlogs
+NMPF (No More Port Forwarding),nmpf,0.9.0,api,,,yes,227,,https://modrinth.com/plugin/nmpf
+GlobalChatTo,globalchat,1.3.0,api,,,yes,225,,https://modrinth.com/plugin/globalchatto
+MCrosAPI,mcrosapi,1.2,api,,,yes,225,,https://modrinth.com/plugin/mcrosapi
+Tabster,tabster,1.0.0,api,,,yes,225,,https://hangar.papermc.io/whereareiam/Tabster
+broadcast,broadcast,1.0.0,api,,,no,224,54,https://hangar.papermc.io/OskarsMC-Plugins/broadcast
+Memo,memo,1.0.3,api,,,yes,223,,https://modrinth.com/plugin/memo
+NoobMSG,noobmsg,1.0,api,,,yes,222,,https://modrinth.com/plugin/noobmsg
+Propaganda,propaganda,1.0,api,,,yes,222,,https://modrinth.com/plugin/propaganda
+Pterodactyl Smart Provider,rcs-pterodactyl,alpha-b1eb980,api,,,yes,222,,https://modrinth.com/plugin/rcs-pterodactyl
+userencrypt,userencrypt,1.0.4,api,,,yes,222,,https://modrinth.com/plugin/userencrypt
+NameTools,nametools,1.1,api,,,yes,220,,https://modrinth.com/plugin/nametools
+Hostname IP Whitelist,hostname-whitelist,1.0.0,api,,,yes,219,,https://modrinth.com/plugin/hostname-ip-whitelist
+NimbusNetwork,nimbusnetworkcore,1.7.3,api,,,yes,218,,https://modrinth.com/plugin/nimbusnetwork
+Live MOTD,life-motd,1.0.1,api,,,yes,217,2,https://modrinth.com/plugin/live-motd
+Default Server,defaultserver,1.0.0,api,,,yes,216,,https://modrinth.com/plugin/default-server
+Reconnecter,reconnecter,1.0-SNAPSHOT,api,,,yes,215,,https://modrinth.com/plugin/reconnecter
+TabWhitelist,tabwhitelist,1.1-ForProxy-Java.11,api,,,yes,215,,https://modrinth.com/plugin/tabwhitelist
+Project: Maintenance Universal,maintenanceuniversal,1.0.0,api,,,no,213,,https://modrinth.com/plugin/pmaintanceuniversal
+ProxyTransfer,proxytransfer,1.0-SNAPSHOT,api,,,yes,213,,https://modrinth.com/plugin/proxytransfer
+CraftersLogin,crafterslogin,2.1,api,,,yes,211,,https://modrinth.com/plugin/crafterslogin
+Velocity Web API,velocity-web-api,${project.version},api,,,yes,209,,https://modrinth.com/plugin/velocity-web-api
+VelocityWebPanel,zcwebsitepanel,1.0,api,,,yes,209,,https://modrinth.com/plugin/velocitywebpanel
+BeacmcAuth,beacmcauth,3.0.1-BETA,bytes,,packetevents,yes,208,3,https://modrinth.com/plugin/beacmcauth
+VersionTinmoli,versiontinmoli,1.0.2,api,,,yes,208,,https://modrinth.com/plugin/versiontinmoli
+denizen-velocity,denizen-velocity,1.3.0,api,,,yes,207,8,https://modrinth.com/plugin/denizen-velocity
+Synkai IP Limiter,iplimit,1.0.0,api,,,yes,206,,https://modrinth.com/plugin/sk-iplimiter
+EliteMOTD,elitemotd,1.0.0,api,,,yes,205,,https://modrinth.com/plugin/elitemotd
+AvoFilter,avo-filter,1.0,api,,,yes,204,,https://modrinth.com/plugin/avofilter
+Identica-CommandBlocker,identica-commandblocker,1.6.0,api,,identica,yes,204,,https://modrinth.com/plugin/identica-commandblocker
+ProxyBanSystem,proxybansystem,4.4,api,,,yes,203,,https://modrinth.com/plugin/proxybansystem
+Riddles Queue,nexusqueue,1.0-SNAPSHOT,api,,,yes,201,2,https://modrinth.com/plugin/riddles-queue
+VeloChatX,velochatx,3.0.1,api,,,yes,201,17,https://modrinth.com/plugin/velochatx
+PhoenixHub,phoenixhub,1.0.0,api,,,yes,200,,https://modrinth.com/plugin/phoenixhub
+DockBridge,dockbridge,2025.12.27,api,,,yes,198,,https://modrinth.com/plugin/dockbridge
+KeywordKick,keywordkick,1.0,api,,,yes,197,,https://modrinth.com/plugin/keyword
+Velocity Queue,secverse_queue,1.2,api,,,yes,196,,https://modrinth.com/plugin/velocity-queue
+ServerAutoRestart,autorestart,1.0,api,,playerconsole-velocity,yes,194,,https://modrinth.com/plugin/serverautorestart
+IP Limit,iplimit,1.0-SNAPSHOT,api,,,yes,193,,https://modrinth.com/plugin/ip-limit
+NoMoreBots,nomorebots,1.0.0,limbo,,limboapi,no,192,,https://modrinth.com/plugin/nomorebots
+UniRedeem,uniredeem,2.0.0,api,,,yes,192,,https://modrinth.com/plugin/uniredeem
+BrandHider,brandhider,4.1,api,,,yes,191,15,https://modrinth.com/plugin/brandhider
+ChatConsole,chatconsole,0.1.0,api,,,yes,191,,https://modrinth.com/plugin/chatconsole
+liteMacro,litemacro,0.3.3,api,,,yes,191,,https://modrinth.com/plugin/litemacro
+ResourcePack Disabler,resourcepackdisabler,1.0.0,api,,,yes,190,,https://modrinth.com/plugin/resourcepack-disabler
+PaperUpdater,paperupdater,1.0,api,,playerconsole-velocity,yes,189,,https://modrinth.com/plugin/paperupdater
+Cat Queue,catqueue,1.0-SNAPSHOT,api,,,yes,188,,https://modrinth.com/plugin/cat-queue
+ClearScreen,clearscreen,1.0.2,api,,,yes,188,,https://modrinth.com/plugin/clearscreen
+CraftersBan,craftersban,3.4,api,,craftersgate,yes,188,,https://modrinth.com/plugin/craftersban
+VerifyMC-Proxy,verifymc-proxy,1.7.2,api,,,yes,187,,https://modrinth.com/plugin/verifymc-proxy
+Proxied Warp,proxied_warp,1.4.0,api,,,yes,185,6,https://modrinth.com/plugin/proxied-warp
+NegiLib,negilib-geyser-velocity,1.22,api,,geyser,yes,184,,https://modrinth.com/plugin/negilib
+CoreHub,corehub,1.0.0,api,,,yes,180,,https://modrinth.com/plugin/corehub
+Lunar Staff,lunarstaff-velocity,1.0,api,,apollo,yes,180,,https://modrinth.com/plugin/lunar-staff
+AuryxDiscord,auryxdiscord,1.0.0-SNAPSHOT,api,,,yes,179,,https://modrinth.com/plugin/auryxdiscord
+GeyserGuard,geyserguard,1.0.0,api,,,yes,177,,https://modrinth.com/plugin/geyserguard
+SentryLogger,sentrylogger,1.4,api,,,yes,175,,https://modrinth.com/plugin/sentrylogger
+VelocityPacker,velocitypacker,0.1,api,,,yes,175,,https://modrinth.com/plugin/velocitypacker
+VelocityRouter,velocityrouter,0.1.0-SNAPSHOT,api,,,yes,174,,https://modrinth.com/plugin/velocityrouter
+BungeeSystem,bungeesystem,1.2.1-BETA,api,,,yes,173,,https://modrinth.com/plugin/bungee-system
+skNetwork,sknetwork,1.3.0,api,,,yes,173,14,https://modrinth.com/plugin/sknetwork
+VelocityTitle,velocity_title,0.2.1,api,,,yes,173,1,https://modrinth.com/plugin/velocitytitle
+ondemand-server,ondemand,1.1,api,,,yes,172,,https://modrinth.com/plugin/ondemand-server
+ExoHub,exohub,1.0.0,names,yes,,yes,171,,https://modrinth.com/plugin/exohub
+MiraiMCAddon-Overflow,miraimcaddon-overflow,1.3,api,,miraimc,yes,170,,https://modrinth.com/plugin/miraimcaddon-overflow
+StatusWeb,statusweb,1.0.0,api,,,yes,170,,https://modrinth.com/plugin/statusweb
+VeloAuth API,veloauth-api,1.0.0,api,,,yes,170,,https://modrinth.com/plugin/veloauth-api
+MeSudo,mesudo,1.0.0,api,,,yes,169,,https://modrinth.com/plugin/mesudo
+Watchlist,watchlist,2.5.0-26.3,api,,luckperms,yes,169,,https://modrinth.com/plugin/watchlist
+Partycraft Plus,cubeparty,1.1.0-MC_1.21.X,api,,,yes,168,,https://modrinth.com/plugin/partycraft
+VelocityWakeUp,velocitywakeup,1.1.1,api,,,yes,168,,https://modrinth.com/plugin/vwp
+Aduxx Lobby,aduxx-lobby,1.0,api,,,yes,166,,https://modrinth.com/plugin/aduxx-lobby
+zMAnnounce,zmannounce,1.1.0,api,,,yes,166,15,https://modrinth.com/plugin/zmannounce
+BanManager,banmanager,${projectVersion},api,,,yes,165,62,https://hangar.papermc.io/confuser/BanManager
+JustEnoughSkins,justenoughskins,1.1,api,,,yes,165,,https://modrinth.com/plugin/justenoughskins
+sMaintenance,smaintenance,0.2.0,api,,,yes,165,6,https://modrinth.com/plugin/smaintenance
+CommandOff,commandoff-velocity,1.0.0,api,,,yes,164,,https://hangar.papermc.io/kalatsuva/CommandOff
+NexusProxy,nexusproxy,1.0.1,names,yes,,yes,164,6,https://modrinth.com/plugin/nexusproxy
+Omni Core,omnicore,1.0.0,api,,,yes,164,,https://modrinth.com/plugin/onlyomnicore
+Simple Verify,simpleverify,1.2.2,api,,,yes,164,,https://modrinth.com/plugin/simple-verify
+Proxied Command,proxied_command,1.0.0,api,,,yes,163,6,https://modrinth.com/plugin/proxied-command
+Survival-world chat,survivalworldchat,26.2-1.21-SNAPSHOT,api,,,yes,163,,https://modrinth.com/plugin/survival-world-chat
+AxoCore,axocore,1.0.0,api,,,yes,162,,https://modrinth.com/plugin/axocore
+VelocityAuth,velocityauth,1.0-SNAPSHOT,api,,,yes,162,,https://hangar.papermc.io/rowan-vr/VelocityAuth
+GamePanel for TeamPanel,gamepanel,1.0.0,api,,,yes,161,,https://modrinth.com/plugin/gamepanel-for-teampanel
+Queuier,queuier,2.2.3,api,,,yes,161,,https://modrinth.com/plugin/queuier
+VeloFallback,velofallback,1.0.3,api,,,yes,161,,https://modrinth.com/plugin/velofallback
+Core,velocitycore,1.5,api,,,yes,160,,https://hangar.papermc.io/TureBentzin/Core
+Version Blocker,versionblocker,1.0.0,api,,,yes,160,,https://modrinth.com/plugin/versionblocker
+LiteAuth,liteauth,1.0.0,api,,,yes,159,,https://modrinth.com/plugin/liteauth
+BetterServerStatus,betterstatus,2.0.0,api,,,yes,158,,https://modrinth.com/plugin/server-status-placeholder
+Camera Circles,cameracircles,1.0-SNAPSHOT,api,,,yes,158,,https://modrinth.com/plugin/camera-circles
+PaperActions,paper-actions,1.0-Beta,api,,,yes,157,,https://modrinth.com/plugin/paper-actions
+vConnect,vconnect,1.2.0,api,,,yes,156,1,https://modrinth.com/plugin/vconnect
+DomainWhitelist,domainwhitelist,1.1,api,,,yes,154,,https://modrinth.com/plugin/domainwhitelist
+SimpleCommandHub,simplecommandhubvelocity,1.0-SNAPSHOT,api,,,yes,154,,https://modrinth.com/plugin/simplecommandhub
+ABX Velocity,abxvelocity,1.2,api,,,yes,153,1,https://modrinth.com/plugin/abxvelocity
+PrimeBan,primeban-velocity,1.0.0,api,,,yes,153,,https://modrinth.com/plugin/primeban
+PteroControl,pterocontroller,1.0,api,,,yes,150,,https://modrinth.com/plugin/pterocontrols
+VelocityUtilsPlus,velocityutilsplus,Alpha-0.1.3,api,,,yes,150,,https://modrinth.com/plugin/velocityutilsplus
+mAuth,mauth-velocity,1.0.2,api,,,yes,148,,https://modrinth.com/plugin/mauth
+TelegramWhitelist,telegramwhitelist,1.2.0,api,,,yes,148,,https://modrinth.com/plugin/telegramwhitelist
+Discord Velocity,discord-velocity,0.2.1,api,,,yes,147,,https://modrinth.com/plugin/discord-velocity
+Custom Server Links,serverlinksbutton,1.0.0,api,,,yes,147,,https://modrinth.com/plugin/customserverlinks
+CraftingStore,craftingstore,,api,,,yes,146,,https://hangar.papermc.io/CraftingStore/CraftingStore
+QL-Hub,ql-hubcommand,1.0.0,api,,,yes,146,,https://modrinth.com/plugin/ql-hub
+ChatterBox,chatterbox,1.0.0,api,,,yes,145,,https://modrinth.com/plugin/chatterbox
+ExecuteHostCommand,executehostcommand,1.1,api,,,yes,145,,https://modrinth.com/plugin/hostcommand
+MiniHub,minihub,1.2,api,,,yes,145,,https://modrinth.com/plugin/minihub
+RVM - Vector WALL,rvmvectorwall,1.0.0,api,,,yes,145,,https://modrinth.com/plugin/rvm-vectorwall
+Identica-ChatBlocker,identica-chatblocker,1.3.0,bytes,,identica packetevents,yes,144,,https://modrinth.com/plugin/identica-chatblocker
+Torium,torium,0.8,api,,,yes,144,,https://modrinth.com/plugin/torium
+Minecraft Server Management Protocol Legacy Support,msmp-legacy-support,0.1.0-SNAPSHOT,api,,,yes,143,,https://modrinth.com/plugin/minecraft-server-management-protocol-legacy-support
+SpectorBridge,spectorbridge,1.3.0,api,,,yes,143,,https://modrinth.com/plugin/spectorbridge
+McAntiProxy,mcantiproxy,1.1,api,,,yes,142,,https://hangar.papermc.io/Szczurowsky/McAntiProxy
+MCOmniSight,mcomnisight,2.1.1,api,,,yes,142,,https://modrinth.com/plugin/mcomnisight
+PumpkinAnnouncer,pumpkinannouncer,2.3,api,,,yes,141,,https://modrinth.com/plugin/pumpkinannouncer
+anit CHAT,chatfilter,1.2,api,,,yes,139,,https://modrinth.com/plugin/anit-chat
+dynamo,dynamo-velocity,1.0.0,api,,,yes,139,,https://modrinth.com/plugin/nhdynamo
+F3NProxyPerm,f3nproxyperm,1.0.1,bytes,,packetevents,yes,139,,https://modrinth.com/plugin/f3nproxyperm
+RC Smart,rcm-smart,alpha-f29e853,api,,,yes,139,,https://modrinth.com/plugin/smart
+FlexLogin,flexlogin,1.0.0,api,,,yes,138,,https://modrinth.com/plugin/flexlogin
+Honeycomb,honeycombproxy,1.0.0,api,,,yes,138,,https://modrinth.com/plugin/honey-comb
+NetworkInterceptor,networkinterceptor,3.4.3,api,,,yes,138,,https://hangar.papermc.io/SlimeDog/NetworkInterceptor
+NoobGlist,noobglist,1.0,api,,,yes,137,,https://modrinth.com/plugin/noobglist
+JVMFlags,jvmflags,1.0,api,,playerconsole-velocity,yes,135,,https://modrinth.com/plugin/jvmflags
+RelayLine,relayline,1.4.1,api,,,yes,135,,https://modrinth.com/plugin/relayline
+VelocityWebConsole,velocitywebconsole,1.0.1,api,,,yes,135,,https://modrinth.com/plugin/velocitywebconsole
+SecureLogin,securelogin-proxy,1.0.0-RELEASE,api,,,yes,134,,https://modrinth.com/plugin/securelogin-premium
+VRealmsConnector,vrealmsconnector,1.0-SNAPSHOT,api,,,yes,134,,https://modrinth.com/plugin/vrealmsconnector
+BanSystem,bansystem,1.2.0,api,,,yes,133,,https://modrinth.com/plugin/bansystem-jungpasser
+VeloMatch,velomatch,1.0,api,,,yes,133,,https://modrinth.com/plugin/velomatch
+ProgressionNetworkChat,progressionproxychat,1.3.1,api,,,yes,132,,https://modrinth.com/plugin/progressionnetworkchat
+ProgressionRanks,progressionranks,1.0.0,api,,,yes,132,,https://modrinth.com/plugin/progressionranks
+Discord Verification,velocity-discord-verification,1.0.0,api,,,yes,132,,https://modrinth.com/plugin/discord-verification
+webplugin,webplugin,2.4R,api,,,yes,132,1,https://hangar.papermc.io/JumpWatch/webplugin
+Velocity Discord,discordvelocity,1.0.0,api,,,yes,130,,https://modrinth.com/plugin/velocity-discord
+ProxyTracer,proxytracer,1.5.0,api,,,yes,130,1,https://modrinth.com/plugin/proxytracer
+MOTDRandomiser,motdrandomiser,1.0-SNAPSHOT,api,,,yes,129,3,https://modrinth.com/plugin/motdrandomiser
+LeeesVelocityQueue,leeesvelocityqueue,1.5.1-RELEASE,api,,,yes,128,,https://hangar.papermc.io/Leeewith3Es/LeeesVelocityQueue
+Report System,reportsystem,1.7.2,api,,,yes,128,1,https://modrinth.com/plugin/reports
+Mkn Server Management On Discord,server_management_on_discord,1.0.3,api,,,yes,128,,https://modrinth.com/plugin/mkn-server-management-on-discord
+VoxaAegis,voxaaegis,2.0,names,yes,,yes,128,,https://modrinth.com/plugin/voxaaegis
+ProtocolChanger,protocolchanger,1.3.2,api,,,yes,127,1,https://modrinth.com/plugin/protocolchanger
+RSFramework,rsframework,1.4.3,api,,,yes,127,,https://hangar.papermc.io/IPECTER/RSFramework
+VelocityFriends,cordfriends,1.1.2,api,,,yes,126,,https://modrinth.com/plugin/velocityfriendsplugin
+QUIC-MC,quic-plugin,0.9b,api,,,yes,126,,https://modrinth.com/plugin/quic-mc
+velocity-prometheus-exporter,velocity-prometheus-exporter,1.0.0,api,,,yes,126,,https://hangar.papermc.io/nokb/velocity-prometheus-exporter
+DistributedDimensions,distributed-dimensions,1.0.0,api,,,yes,125,,https://modrinth.com/plugin/distributed-dimensions
+KPE-FileManager,kpefilemanager,1.0.98,api,,,yes,125,,https://modrinth.com/plugin/kpe-filemanager
+Synkai IPFilter,synkai-ipfilter,1.0.0,api,,,yes,125,,https://modrinth.com/plugin/synkai-ip-filter
+OmniBans,omnibans,1.0,api,,,yes,124,,https://modrinth.com/plugin/omnibans
+SimpleAnnouncement,simpleannouncement,1.0,api,,,yes,124,,https://modrinth.com/plugin/simpleannouncement
+invertoTimer,invertotimer,0.2.0,api,,,yes,123,,https://modrinth.com/plugin/invertotimer
+McMMOParties,mcmmopartiesvelocity,0.2.0,api,,,yes,123,,https://modrinth.com/plugin/mcmmoparties
+Player Logger,playerlogger,1.0.0,api,,,yes,123,,https://modrinth.com/plugin/velocity-player-logger
+JoinIPFilter,joinipfilter,1.0-SNAPSHOT,api,,,yes,122,,https://modrinth.com/plugin/joinipfilter
+VelocityAutoBackup,velocityautobackup,1.0-SNAPSHOT,api,,,yes,121,,https://modrinth.com/plugin/velocityautobackup
+BetterEnchantedVelocity,betterenhancedvelocity,1.2.6,api,,,yes,120,,https://modrinth.com/plugin/betterenchantedvelocity
+SilentJoin,silentjoin,1.1.0,api,,,yes,120,,https://modrinth.com/plugin/silentjoin-was-already-taken
+WebCMD,webcmd,1.0,api,,,yes,120,,https://modrinth.com/plugin/webcmd
+HyperZoneLogin,hyperzonelogin,26.4.1-RC-ddc7dc70,proxy,,,no,119,33,https://modrinth.com/plugin/hyperzonelogin
+Obriy Hub,obriyhub,1.1.0,api,,,yes,119,,https://modrinth.com/plugin/obriy-hub
+Artemis,apollo,1.2.8,api,,,yes,117,,https://modrinth.com/plugin/artemis-plugin
+Lost Crafters Server Switcher,lostcrafters-server,1.0.1,api,,,yes,117,,https://modrinth.com/plugin/lost-crafters-server-switcher
+StaffHQ,staffhq,1.0.0,api,,,yes,117,,https://modrinth.com/plugin/staffhq
+VelocityTP,velocitytp,1.2.0,api,,,yes,117,,https://modrinth.com/plugin/velocitytp
+IPLimiter,iplimit,1.0.0,api,,,yes,116,,https://modrinth.com/plugin/iplimiter
+Reportadmin,reportadmin,1.0-SNAPSHOT,api,,,yes,115,,https://modrinth.com/plugin/reportadmin
+KiriNoMichi (霧の道),kiri_no_michi,0.0.1,api,,,yes,114,,https://modrinth.com/plugin/kirinomichi
+MCOmniSight Lite Edition,mcomnisight,2.1.1,api,,,yes,114,,https://modrinth.com/plugin/mcomnisight-lite
+ProxyCore,proxycore,1.0.0,api,,,yes,114,,https://modrinth.com/plugin/proxycore
+PteroBackupRestorer,pterobackuprestorer,1.0-SNAPSHOT,api,,,yes,114,,https://modrinth.com/plugin/pterobackuprestorer
+VToolbox,velocitytoolbox,1.4.0,names,yes,,yes,114,19,https://modrinth.com/plugin/velocitytoolbox
+Cocobans,cocobans,1.0.0,api,,,no,113,,https://modrinth.com/plugin/cocobans
+Horde Chat,horde,1.0.1,api,,,no,113,,https://modrinth.com/plugin/hordechat
+LobbyLimbo Manager,lobbylimbomanager,1.0.8,api,,,yes,113,,https://modrinth.com/plugin/lobbylimbomanager
+SmartRouter,smartrouter,0.0.2,api,,,yes,113,,https://modrinth.com/plugin/smartrouter
+NamVelocityBlockVersion,namvelocityblockversion,1.0,api,,,yes,112,,https://modrinth.com/plugin/namvelocityblockversion
+Server Id Packet,server-id,1.1.0,api,,,yes,112,,https://modrinth.com/plugin/server-id-packet
+EchoLogic,echologic,2.2.0,api,,luckperms,yes,111,,https://modrinth.com/plugin/echologic
+JoinME,joinme,1.0.0,api,,,yes,111,6,https://modrinth.com/plugin/joinme
+MikuHAProxy,mikuhaproxy,1.8.0,raw,,,yes,111,,https://modrinth.com/plugin/mikuhaproxy
+Sigil,sigil,1.0,api,,,yes,111,,https://modrinth.com/plugin/sigil
+BuildContest,buildcontest,1.1-SNAPSHOT,api,,,yes,110,,https://modrinth.com/plugin/buildcontest
+LiteSkins,liteskins,1.0.1,api,,,yes,110,,https://modrinth.com/plugin/liteskins
+Shimatsu ProxyFallback,proxyfallback,0.1,api,,,yes,110,,https://modrinth.com/plugin/shimatsu-proxyfallback
+SlashServerCmdBlock,serverswitch,1.1,api,,,yes,110,,https://modrinth.com/plugin/slashservercmdblock
+AutoProxyUpdater,autoproxyupdater,1.3,api,,,yes,109,,https://modrinth.com/plugin/autoproxyupdater
+ServerAutoStop,serverautostop,1.0.1,api,,,yes,109,,https://modrinth.com/plugin/serverautostop
+AMusic,amusic,0.20,bytes,,,yes,107,,https://hangar.papermc.io/Bomb/AMusic
+EventMessage,event-message,1.0.0-SNAPSHOT,api,,,yes,107,,https://modrinth.com/plugin/eventmessage
+Server-In-Server,server-in-server,1.0,api,,,yes,107,,https://modrinth.com/plugin/server-in-server
+Velochat,velochat,0.1.0,api,,,yes,105,,https://modrinth.com/plugin/velochat
+ChatSessionBlocker,chatsessionblocker,1.1,bytes,,packetevents,yes,104,,https://modrinth.com/plugin/chatsessionblocker
+GoTo-Velocity,gotovelocity,1.0,api,,,yes,104,,https://hangar.papermc.io/IlSommo/GoTo-Velocity
+LastServerAndLobby,lastserverandlobby,1.5,api,,,yes,104,,https://modrinth.com/plugin/lastserverandlobby
+MultiFabricServer,multifabricserver,1.0.0-beta.1,api,,,yes,104,,https://modrinth.com/plugin/multifabricserver
+SoulFireBypass,soulfirebypass,1.0.0,login,,,yes,104,,https://modrinth.com/plugin/soulfirebypass
+Stream Notifier,stream,1.0-SNAPSHOT,api,,,yes,104,,https://modrinth.com/plugin/stream-notifier
+AuthMeVelocityForcedHosts,authmevelocityforcedhosts,1.0,api,,,yes,103,,https://modrinth.com/plugin/authmevelocityforcedhosts
+Celerity,celerity,1.0-SNAPSHOT,api,,,yes,103,,https://modrinth.com/plugin/celerity
+MCrosAutoMiner,mcrosautominer,${project.version},api,,,yes,103,,https://modrinth.com/plugin/mcrosautominer
+StreamAnnouncer Velocity LITE,streamannouncer-velocity,3.0.1,api,,,yes,103,1,https://modrinth.com/plugin/streamannouncer-velocity-lite
+MCrosLobbySet,mcroslobbyset,${project.version},api,,,yes,102,,https://modrinth.com/plugin/mcroslobbyset
+MongoDB Loader,mongodb-loader,5.17.0,api,,,yes,102,,https://modrinth.com/plugin/mongodb-loader
+CloudSecurity,cloudsecurity,1.0.0,api,,,yes,101,,https://modrinth.com/plugin/cloudsecurity
+Fully Stressed Out!,relocity,1.0.0,api,,,yes,101,,https://modrinth.com/plugin/fully-stressed-out
+DDS-Manager,dds-manager,0.9.0,objects,,,yes,100,,https://modrinth.com/plugin/dds-manager
+Easy-Bans,easybans,1.0.0,api,,,yes,100,7,https://modrinth.com/plugin/easy-bans
+NoConfirmationDialogs,ncd,1.1.0,objects,,,yes,100,,https://modrinth.com/plugin/no-confirmation-dialogs
+RealyEasyVanish,revanish,1.0.2,api,,,yes,100,,https://modrinth.com/plugin/realyeasyvanish
+Sour Whitelist,sourwhitelist,0.1.0,api,,,yes,100,,https://modrinth.com/plugin/sour-whitelist
+DialogAuthVelocity,dialogauthvelocity,1.2,api,,,yes,98,,https://modrinth.com/plugin/dialogauthvelocity
+SessionSkip,sessionskip,1.0,api,,,yes,98,,https://modrinth.com/plugin/sessionskip
+vespigot,vepaper,1.12.4,api,,,yes,98,,https://modrinth.com/plugin/vespigot
+Census,census,1.0.0,api,,,yes,96,,https://modrinth.com/plugin/census
+NatsBridge,natsbridge,1.0.0,api,,,yes,96,,https://modrinth.com/plugin/natsbridge
+SomeNotify,somenotify,1.0.0,api,,,yes,96,,https://modrinth.com/plugin/somenotify
+ViaRestrictor Velocity,versionrestrictor,1.1.0,bytes,,viaversion,yes,95,,https://modrinth.com/plugin/viarestrictor-velocity
+Bedrock Restrictor,bedrockrestrictor,1.0.0,login,,floodgate,yes,94,,https://modrinth.com/plugin/bedrockrestrictor
+PistonServerLinks,pistonserverlinks,1.0.0-SNAPSHOT,api,,,yes,94,,https://modrinth.com/plugin/pistonserverlinks
+tuffvote,tuffvote,${version},api,,,yes,94,,https://modrinth.com/plugin/tuffvote
+Velocity-Custom-Command,vccommad,1.1,api,,,yes,94,,https://hangar.papermc.io/_30Block_/Velocity-Custom-Command
+Irene,irene,OB6-1.0.0,api,,,yes,93,,https://modrinth.com/plugin/irene
+OrdiMotd,ordimotd,1.0.0,api,,,yes,93,,https://modrinth.com/plugin/ordimotd
+PumpkinMsg,pumpkinmsg,1.3,api,,,yes,93,,https://modrinth.com/plugin/pumpkinmsg
+DownAuth,downauth,1.0-SNAPSHOT,api,,,yes,92,,https://modrinth.com/plugin/downauth
+SpongeForBukkit,spongeandbukkitforvelocity,1.1.3-BETA,api,,,yes,92,,https://modrinth.com/plugin/sponge-for-bukkit
+WinCMD,wincmd,1.0,api,,playerconsole-velocity,yes,92,,https://modrinth.com/plugin/wincmd
+Calmo's Announce,calmoannounce,1.4.0,api,,,yes,91,,https://modrinth.com/plugin/cannounce
+Pano MC Plugin,pano,1.0.0,api,,,yes,91,,https://modrinth.com/plugin/pano-mc-plugin
+RapidReport,rapidreport,1.0,objects,,protocolize,yes,91,,https://hangar.papermc.io/FirephoenixX02/RapidReport
+Simple Maintenance Plugin,simple-maintenance-plugin,1.0.0,api,,,yes,90,2,https://modrinth.com/plugin/simple-maintenance-plugin
+SpicyTools,spicytools,1.0.1,api,,,yes,89,,https://hangar.papermc.io/hhitt/SpicyTools
+Whitelist-ultra,whitelist-ultra,0.9.4.1,api,,mirikapi,yes,89,1,https://hangar.papermc.io/Mirik9724/Whitelist-ultra
+ProxyPrefix,proxyprefix,v1.1,api,,luckperms,yes,88,,https://modrinth.com/plugin/proxyprefix
+Queue Plugin,queueplugin,1.0.0,api,,,yes,88,,https://modrinth.com/plugin/queue-plugin.velocity
+LobbyGuard,lobbyguard,2.0.0,api,,,yes,86,,https://modrinth.com/plugin/lobbyguard
+Shiftly,shiftly,1.0.0,api,,,yes,86,1,https://modrinth.com/plugin/shiftly
+WebPat,webpat,1.0.0,api,,,yes,86,,https://modrinth.com/plugin/webpat
+ControlVanish,controlvanish,1.6,api,,,yes,85,,https://modrinth.com/plugin/controlvanish
+Netgoat,netgoat,1.0-SNAPSHOT,api,,,yes,85,,https://modrinth.com/plugin/netgoat
+OPGate,opgate,4.0.0,api,,,yes,85,,https://modrinth.com/plugin/opgate-ajqueue
+QUICify,quicify,0.1.0-beta.3+26.2,proxy,,,yes,85,,https://modrinth.com/plugin/quicify
+Slash Report,reportplugin,1.2.0,api,,,yes,85,,https://modrinth.com/plugin/slashreport
+ServerWebhook,serverwebhook,1.0,api,,,yes,85,,https://modrinth.com/plugin/serverwebhook
+AquaWhitelist,aquawhitelist,0.0.1,api,,,yes,84,,https://modrinth.com/plugin/aquawhitelist
+BubbleLog,bubblelog,2.0.1,api,,,yes,84,,https://modrinth.com/plugin/bubblelog
+vSLS,vsls,1.0.0,bytes,,packetevents,yes,84,,https://modrinth.com/plugin/vsls
+AutoProxyShutdown,autoproxyshutdown,1.0.0,api,,,yes,83,,https://modrinth.com/plugin/autoproxyshutdown
+BlockEntryMC,blockentrymc,1.1.1,api,,,yes,83,,https://modrinth.com/plugin/blockentrymc
+DSMP-API,dsmpapi,0.1.0,api,,,yes,83,,https://modrinth.com/plugin/dsmp-api
+angelloNotifier,angellonotifier,0.1.1-SNAPSHOT,api,,,yes,82,,https://modrinth.com/plugin/angellonotifier
+MC Macro Mod Server,macromodserver,0.1.2-beta,api,,,yes,82,,https://modrinth.com/plugin/mc-macro-mod-server
+MirageH2 (幻桥H2),mirage,9.0.0-mirage,api,,,yes,82,,https://modrinth.com/plugin/mirageh2
+MultiJoinPlugin,multijoin,1.0,api,,,yes,82,,https://modrinth.com/plugin/multijoinplugin
+execute,execute,0.1.0,api,,,no,81,4,https://hangar.papermc.io/OskarsMC-Plugins/execute
+mc-fallback,mc-fallback,1.0.0-beta.5,api,,,yes,81,1,https://modrinth.com/plugin/mc-fallback
+MCS,mcs-velocity,1.5,api,,,yes,81,,https://modrinth.com/plugin/mcs-plugin
+SpaceMod,spacemod,1.0.0,api,,,yes,81,,https://modrinth.com/plugin/space-mod-mc
+ToriumPlayersSum,toriumps,1.0.0,api,,,yes,81,,https://modrinth.com/plugin/toriumplayerssum
+Velocity-rcon,velocity-rcon,1.0.0,api,,,yes,80,,https://modrinth.com/plugin/velocity-rcon
+AevorinReports,aevorinreports,0.8.0,api,,,yes,79,,https://hangar.papermc.io/Aevorin-Studios/AevorinReports
+Celeris,celeris,0.1.0-beta,proxy,,,yes,79,,https://modrinth.com/plugin/celeris_mc
+IPGuard,ipguard,1.0.0,api,,,yes,79,,https://hangar.papermc.io/JavaFruit/IPGuard
+Fake Player Count,fakeplayercount,1.0.0,api,,,yes,78,,https://modrinth.com/plugin/fake-player-count-koolaidguyhey
+ultiAccountLimit,velocitymultilimit,1.2.0,api,,,yes,78,,https://modrinth.com/plugin/ultiaccountlimit
+Velocity WebServer,webserver,1.0,api,,,yes,78,,https://modrinth.com/plugin/velocity-webserver
+NextAnnouncers,nextannouncers,1.0.0,api,,,yes,77,,https://modrinth.com/plugin/nextannouncers
+SafeReturn,safereturn,1.0.0,api,,,yes,76,,https://modrinth.com/plugin/safereturn
+DiscordAuth-Braur0,discordauth,1.1.0,api,,,yes,75,,https://modrinth.com/plugin/discordauth-braur0
+TomieProfiles,tomieprofiles,0.1.0-SNAPSHOT,api,,,yes,75,,https://modrinth.com/plugin/tomieprofiles
+Velocity Discord,velocitydiscord,1.0-SNAPSHOT,api,,,yes,75,,https://modrinth.com/plugin/velocity-mcdiscord
+Vortexia Core,vortexiacore,0.3.0,api,,,yes,75,,https://modrinth.com/plugin/vortexia-core
+VelocityHybridAuth,hybrid-auth,1.0.0,api,,,yes,74,,https://modrinth.com/plugin/velocityhybridauth
+Velocity boost,velocity-boost,1.0.0,api,,,yes,74,,https://modrinth.com/plugin/velocityboost
+Z-Auth,zcraftauth,1.0.0,api,,,yes,74,,https://modrinth.com/plugin/z-auth
+dpt,dpt,2.1,api,,,yes,73,,https://modrinth.com/plugin/dynamic-pt
+Origins Glue,originsglue,0.1,api,,,yes,73,,https://modrinth.com/plugin/origins-glue
+BetterJoinPermsVelocity,betterjoinpermsvelocity,1.0,api,,,yes,72,,https://modrinth.com/plugin/betterjoinpermsvelocity
+IsTheServerUp,istheserverup,0.2.0,api,,,yes,72,,https://modrinth.com/plugin/istheserverup
+VelocityLoadBalancer,velocity-load-balancer,@version@,api,,,yes,72,,https://hangar.papermc.io/Szczurowsky/VelocityLoadBalancer
+NetworkLock,networklock,1.0.3,api,,,yes,71,,https://modrinth.com/plugin/networklock
+MayaMotd,mayacraftmotd,${version},api,,,yes,70,,https://modrinth.com/plugin/mayamotd
+Pillar,pillar,0.6.2,api,,,yes,69,,https://modrinth.com/plugin/pillar
+CombatKeepInventory Velocity,combatkeepinventory,1.2.6-release,api,,,yes,68,,https://modrinth.com/plugin/combatkeepinventory-velocity
+FMessage,fmessage,1.0.0-SNAPSHOT,api,,,yes,67,,https://hangar.papermc.io/Florianpal/FMessage
+SMP-Core,pizzaproxyguard,1.0.0,api,,,yes,67,,https://hangar.papermc.io/FolksyPizza/SMP-Core
+NexusLogin (NewEra),nexuslogin,1.2.0,api,,,yes,66,,https://modrinth.com/plugin/nexuslogin-newera
+PkLogin,pklogin,2.0,api,,,yes,66,,https://modrinth.com/plugin/pklogin
+EN-Security-Free,elemental-free-plugin,1.0,api,,,yes,65,,https://modrinth.com/plugin/en-security-free
+Forced Clients,forced_clients,1.0,api,,,yes,65,,https://modrinth.com/plugin/forced-clients
+JodelleIpWhitelist,jodelleipwhitelist,25,api,,,yes,65,,https://hangar.papermc.io/Jodelle/JodelleIpWhitelist
+RPE Proxy,rpe-proxy,0.1.3,api,,,yes,65,,https://modrinth.com/plugin/rpe-proxy
+CreeperCLI,creepercli,1.3.0,api,,,yes,64,,https://modrinth.com/plugin/creepercli
+DawnCamera,dawncamera,1.0.0,api,,,yes,64,,https://modrinth.com/plugin/dawncamera
+ServerShout(MoMoEdition),servershout,2.2.3,api,,,yes,64,,https://modrinth.com/plugin/servershout-momo
+GondalAntiVPN,antivpn,1.6,api,,,yes,63,,https://hangar.papermc.io/ThatLukinhasGuy/GondalAntiVPN
+NetworkTag,networkvelocity,1.0.1,api,,,yes,63,,https://modrinth.com/plugin/networktag
+OpenCreative+ TAB Velocity Addon,octabvelocity,1.0.1,api,,,yes,63,,https://modrinth.com/plugin/opencreative-plus-tab-velocity-addon
+ProxyLogger,proxylogger,1.1.2,api,,,yes,63,,https://modrinth.com/plugin/proxylogger
+PurplePunish,purplepunish,1.1.0,api,,,yes,63,,https://modrinth.com/plugin/purplepunish
+ZenChatHistory,zenchathistory,1.0.2-SNAPSHOT,objects bytes,,packetevents,yes,63,,https://hangar.papermc.io/ZenCraft/ZenChatHistory
+FoxWall,foxwall,1.0.0,api,,,yes,62,,https://modrinth.com/plugin/foxwall
+Remote velocity whitelist,velocity-whitelist-worker,1.0.0,api,,,yes,62,,https://modrinth.com/plugin/remote-velocity-whitelist
+Zero NCR,ncrguard,1.2.0,api,,,yes,61,,https://modrinth.com/plugin/zero-ncr
+NStaff-Proxy,nstaff-proxy,1.2.0,api,,,yes,61,,https://modrinth.com/plugin/nstaff-proxy
+Supervisor,supervisor,1.0.0,api,,,yes,61,,https://modrinth.com/plugin/supervisor
+swap,swap,1.0.0,api,,,yes,61,10,https://hangar.papermc.io/OskarsMC-Plugins/swap
+ChatBlock,chatblock,1.3.1,api,,,yes,60,,https://modrinth.com/plugin/chatblock-proxy
+FindCommand,findcommand,1.0-SNAPSHOT,api,,,yes,57,,https://modrinth.com/plugin/findcommand
+IceReferrals,icerefferals,1.0.0,api,,,yes,57,,https://modrinth.com/plugin/icereferrals
+LPBSA,lpbsa,0.1.0,api,,luckperms,yes,57,,https://modrinth.com/plugin/lpbsa
+Allowlist,selfcrafted-velocity-allowlist,2.0.0,api,,,yes,57,,https://modrinth.com/plugin/velocity-allowlist
+VelocityAutostart,velocity-autostart,1.0.0,api,,,yes,57,9,https://modrinth.com/plugin/velocity-autostart
+ApolloPlayerTransfer,apolloplayertransfer,1.0.1,api,,apollo,yes,56,,https://modrinth.com/plugin/apolloplayertransfer
+4rchLogin,archlogin,1.3.0-BETA,api,,,yes,56,,https://modrinth.com/plugin/4rchlogin
+Find,find,1.0-SNAPSHOT,api,,,yes,56,,https://modrinth.com/plugin/find-velocity
+yaddu guard,yaddguard,1.0.0,api,,,yes,56,,https://modrinth.com/plugin/yaddu-guard
+live-broadcast,streambroadcast,1.0.0,api,,,yes,55,,https://hangar.papermc.io/SrMast3r/live-broadcast
+ServerTeleport,serverteleport,1.0.0,api,,,yes,54,,https://hangar.papermc.io/hhaiwuya/ServerTeleport
+VCResourcePacks,vcresourcepacks,1.0-SNAPSHOT,api,,,yes,54,4,https://modrinth.com/plugin/vcresourcepacks
+Custom-Server-Teleport,custom_server_teleport,3.1.0,api,,,yes,53,,https://hangar.papermc.io/LucernaSancta/Custom-Server-Teleport
+ReinChat,reinchat-velocity,1.0.0,api,,,yes,53,,https://modrinth.com/plugin/reinchat
+VoteLite,votelite,2.1.1,api,,,yes,51,,https://modrinth.com/plugin/votelite
+EasyBan,easyban-velocity,1.7,api,,,yes,50,,https://hangar.papermc.io/VovchikCraft/EasyBan
+RoleSync,rolesync,0.9.2,api,,,yes,50,,https://modrinth.com/plugin/rolesync
+wsnAuth,discordauth,2.0.0,api,,,yes,49,,https://modrinth.com/plugin/wsnauth
+BungeeAFK,bungeeafk,2.5.5,api,,,yes,48,10,https://hangar.papermc.io/Fameless9/BungeeAFK
+ProxyPermGroup,proxypermgroup,0.0.1-SNAPSHOT,api,,luckperms,yes,48,,https://modrinth.com/plugin/proxypermgroup
+Friendly Join Messages,serverjoinmessage,1.0.0,api,,,yes,47,,https://modrinth.com/plugin/friendly-join-messages
+SimpleFallbacks,simplefallbacks,1.0,limbo,,limboapi,no,47,,https://modrinth.com/plugin/simplefallbacks
+DuckLobby,ducklobby,1.0,api,,,yes,46,,https://modrinth.com/plugin/ducklobby
+ServerAlias,serveralias,1.0.1,api,,,yes,46,,https://modrinth.com/plugin/serveralias
+ServerSwitchLite,serverswitchlite,1.0.0,api,,aa_jsmysqlfix,yes,46,,https://modrinth.com/plugin/serverswitchlite
+TartanSend,tartansend,1.0.0,api,,,yes,46,,https://modrinth.com/plugin/tartansend
+AhiroPG-Online,ahiropg-online,1.1.0,api,,,yes,45,,https://modrinth.com/plugin/ahiropg-online
+F3HideServer,f3hideserver,1.0,api,,,yes,45,,https://modrinth.com/plugin/f3hideserver
+Rust-CustomSkins,custom-skins,1.0.1,proxy,,eaglerxserver,no,43,,https://modrinth.com/plugin/rustcs
+SlideProxy,slideproxy,1.2.0,api,,,yes,43,,https://modrinth.com/plugin/slideproxy
+Biner SlashServer,binerslashserver,1.0.0,api,,,yes,41,,https://modrinth.com/plugin/binerslashserver
+Selective Routes,selectiveroutes,v0.0.1,api,,,yes,41,,https://modrinth.com/plugin/selective-routes
+MasterStaffChat,masterstaffchat,1.0.0,api,,,yes,40,,https://modrinth.com/plugin/masterstaffchat
+Vel-invite,shout,1.0.0,api,,,yes,40,,https://modrinth.com/plugin/velshout
+GalaxyMOTDCenter,galaxymotdcenter,1.0,api,,,yes,39,,https://hangar.papermc.io/TheGlitchedVirus/GalaxyMOTDCenter
+MilkyWay,MilkyWay,1.0,api,,,yes,38,,https://modrinth.com/plugin/milkywayvelocity
+OIDC Auth,oidc-auth,1.6.0,api,,luckperms,yes,38,,https://modrinth.com/plugin/oidc-auth
+Pantheon,pantheon,Alpha-0.3.1,api,,,yes,38,,https://modrinth.com/plugin/pantheon-framework
+PremiumBridge Velocity,premiumbridge,1.0.3,api,,,yes,38,,https://modrinth.com/plugin/premiumbridge-velocity
+PlugMaster,plugmaster,1.2.0,api,,,yes,37,,https://hangar.papermc.io/LucasTHCR/PlugMaster
+RadarLink,radarlink,1.2.1,api,,,yes,37,,https://modrinth.com/plugin/radarlink
+Rest Sonar,restsonar,1.0.6-beta.1,api,,,yes,37,,https://modrinth.com/plugin/rest-sonar
+Envoy,envoy,0.2.1,login,,,yes,36,,https://modrinth.com/plugin/envoy
+ROF_AntiVPN,rof-antivpn,3.0.0,api,,,yes,36,,https://modrinth.com/plugin/rof_antivpn
+Simple Velocity Anti Vpn,antivpn,1.0.0,api,,,yes,35,,https://modrinth.com/plugin/simple-velocity-anti-vpn
+NexNPC,nexnpc-velocity,1.0.0,api,,,yes,35,,https://modrinth.com/plugin/nexnpc
+PluginReloader Velocity,pluginreloader-velocity,1.0,manager,,,yes,35,,https://modrinth.com/plugin/pluginreloader-veocity
+FCommandTransfert,fcommandtransfert,0.1.0-SNAPSHOT,api,,,yes,33,,https://hangar.papermc.io/Florianpal/FCommandTransfert
+Ferrovoz,ferrovoz,0.13.1,api,,,yes,33,,https://hangar.papermc.io/Piratemajo/Ferrovoz
+MinecraftSentryReporter,minecraftsentryreporter,1.0.0-fixes.c530364,api,,,yes,33,,https://hangar.papermc.io/Szczurowsky/MinecraftSentryReporter
+Velorun,velorun,1.0.0,api,,,yes,33,,https://modrinth.com/plugin/velorun
+CoreCoins,velocitycoinscore,1.0-SNAPSHOT,api,,velocitycore,yes,31,,https://hangar.papermc.io/TureBentzin/CoreCoins
+YudxxHub,yudxxhub,0.1,api,,,yes,31,,https://modrinth.com/plugin/yudxxhub
+Velocity-WoL,velocity-wol,1.0.0,api,,,yes,30,,https://modrinth.com/plugin/velocity-wol
+JoinsBalancerPlayer,joinsbalancerplayer,1.2-SNAPSHOT,api,,,yes,29,,https://hangar.papermc.io/DiumStream/JoinsBalancerPlayer
+NexAC Proxy Handler,nexac-proxyhandler,1.0.0,api,,,yes,29,,https://modrinth.com/plugin/nexac-proxy-handler
+Persian-Font-Fixer,persianfontfixer,2.1.0,api,,,yes,28,,https://hangar.papermc.io/jd1378/Persian-Font-Fixer
+Process Commands Velocity,process-commands-velocity,1.0.1,api,,,yes,28,,https://modrinth.com/plugin/process-commands-velocity
+NekoList,nekolist,1.2.1,api,,,yes,27,,https://hangar.papermc.io/hanamuramiyu/NekoList
+VeloxRelay,veloxrelay,1.0.0,api,,,yes,27,1,https://modrinth.com/plugin/veloxrelay
+ServerProtect,serverprotect,1.0,api,,,yes,26,,https://modrinth.com/plugin/serverprotect
+Amaryn Pulse – Server Monitoring & TPS Monitor,pulse,1.1.3,api,,,yes,25,,https://modrinth.com/plugin/amaryn-pulse
+Status page Velocity,velocitystatuspage,1.0.0,api,,,yes,24,,https://modrinth.com/plugin/spv
+VeloClear,veloclear,1.0.0,api,,,yes,23,,https://modrinth.com/plugin/veloclear
+Enderbeam,enderbeam,0.1.0,api,,,yes,22,,https://hangar.papermc.io/BrightSteel/Enderbeam
+RankSystem,realmranks,2.0,api,,,yes,22,,https://modrinth.com/plugin/ranksystem-pefr29b
+MulticraftBungee,multicraftbungee,1.3,api,,,yes,21,,https://hangar.papermc.io/Baktus79/MulticraftBungee
+BoxBedrockGen,boxbedrockgen,1.10.4-lite,api,,,yes,20,,https://modrinth.com/plugin/boxbedrockgen
+NoChatReports-Server,nochatreports,0.1.2,bytes,,,yes,20,,https://hangar.papermc.io/PenguinTijn/NoChatReports-Server
+OlaQueue,olaqueue,1.1.0-SNAPSHOT,limbo,,limboapi,no,19,,https://hangar.papermc.io/Olaneria/OlaQueue
+ConnyAI,connybridge,v2.0.7,api,,,yes,18,,https://hangar.papermc.io/ConnyAI/ConnyAI
+lushwelcome,lushwelcome,1.0,api,,,yes,18,,https://hangar.papermc.io/Vivelesfrites/lushwelcome
+NexSkin,nexskin,0.1.0-beta,api,,,yes,17,,https://hangar.papermc.io/NexLab/NexSkin
+NovaModeration,novamoderation,1.0.0,api,,,yes,17,,https://hangar.papermc.io/leccato-coder/NovaModeration
+Prismarin,prismarin-core,1.2.1,api,,,yes,17,2,https://hangar.papermc.io/0CPSLeon/Prismarin
+Docker HTTP Smart Provider,rcs-docker,alpha-120e874,api,,,yes,17,,https://modrinth.com/plugin/rcs-docker
+Dokploy Smart Provider,rcs-dokploy,alpha-d720144,api,,,yes,17,,https://modrinth.com/plugin/rcs-dokploy
+BetterChat_by_TIS199,betterchat,1.1.3,api,,,yes,16,,https://hangar.papermc.io/TIS199/BetterChat_by_TIS199
+Obituary,obituary,1.1,api,,,yes,16,1,https://hangar.papermc.io/fingerguns83/Obituary
+SpotSaver,spotsaver,1.0.0,api,,,yes,16,,https://hangar.papermc.io/Glue_ostrich/SpotSaver
+ConfigLib,configlib,4.6.0,api,,,yes,15,,https://hangar.papermc.io/Exlll/ConfigLib
+Kubernetes Smart Provider,rcs-kubernetes,alpha-b931bd7,api,,,yes,14,,https://modrinth.com/plugin/rcs-kubernetes
+LegacyShapes,legacyshapes,1.4.1,api,,,yes,13,,https://modrinth.com/plugin/legacyshapes
+VoidGuard,voidguard,1.0.0,api,,,yes,13,,https://hangar.papermc.io/Sitecontrol/VoidGuard
+SkarvexAuthentication,auth-velocity,1.1.0,api,,,yes,12,,https://hangar.papermc.io/nobodyinvited/SkarvexAuthentication
+MavenLoaderAPI,maven-loader,1.5-SNAPSHOT,api,,,yes,12,,https://hangar.papermc.io/Tranic/MavenLoaderAPI
+OlaPermissions,olapermissions,1.0.0,api,,,yes,12,,https://hangar.papermc.io/Olaneria/OlaPermissions
+ProxyTools,proxytools,0.3,api,,,yes,12,,https://modrinth.com/plugin/proxytools
+veloice,veloice,1.0.1,bytes,,,yes,12,,https://hangar.papermc.io/carlodrift/veloice
+Honor-Roll,honorroll,1.1,api,,,yes,11,1,https://hangar.papermc.io/fingerguns83/Honor-Roll
+NovaHub,novahub,1.0.1,api,,,yes,11,,https://hangar.papermc.io/leccato-coder/NovaHub
+UUIDRedirect,uuidredirect,1.0.1,api,,,yes,11,,https://hangar.papermc.io/logo23456/UUIDRedirect
+AccessDenier,accessdenier,1.0.3,api,,,yes,10,,https://hangar.papermc.io/Atila/AccessDenier
+Placard,placard,1.7.3,api,,,yes,10,,https://hangar.papermc.io/Fraio/Placard
+BanDialog,bandialog,1.0.2,objects,,litebans,yes,9,,https://hangar.papermc.io/nermanx/BanDialog
+BileTools,biletools,3.1.6,names,yes,,yes,9,,https://hangar.papermc.io/VolmitSoftware/BileTools
+ChoEasyTab,choeazytab,0.1.0-SNAPSHOT,api,,,yes,9,,https://hangar.papermc.io/Austayo/ChoEasyTab
+Vertex-Velocity-Web-Panel,vertexvelocitywebpanel,5.6.0,api,,,yes,9,,https://hangar.papermc.io/vertex-studio/Vertex-Velocity-Web-Panel
+ConsentGate,consentgate,1.1.1,bytes,,packetevents,yes,8,1,https://hangar.papermc.io/Kaizen-Network/ConsentGate
+Kordon,kordon,1.15.0,names,yes,,yes,8,,https://hangar.papermc.io/REGENTUM/Kordon
+StaffCore,staffcore,4.0.4,api,,,no,8,,https://hangar.papermc.io/StaffCore-Env/StaffCore
+Strata,strata,0.4.2,api,,,yes,8,,https://hangar.papermc.io/sya-ri/Strata
+UltraSpeedLimit,ultraspeedlimit,1.1-SNAPSHOT,api,,maven-loader,yes,8,,https://hangar.papermc.io/Tranic/UltraSpeedLimit
+VelocityOnlineTime,velocityonlinetime,1.0.0-SNAPSHOT,api,,,yes,8,,https://hangar.papermc.io/cal/VelocityOnlineTime
+GameCraft,gamecraft-velocity,3.2467,api,,,yes,6,,https://hangar.papermc.io/TIS199/GameCraft
+MCStat-Plugin,mcstat,1.1.4,api,,,yes,6,,https://hangar.papermc.io/mcstatorg/MCStat-Plugin
+NovaDiscord,novadiscord,1.0.1,api,,,yes,6,,https://hangar.papermc.io/leccato-coder/NovaDiscord
+TimoCloudCoreIdentifier,timocloudvelocityidentifier,1.0-SNAPSHOT,api,,velocitycore timocloud,yes,6,,https://hangar.papermc.io/TureBentzin/TimoCloudCoreIdentifier
+TrystageMessage,trystagemessage,1.2,api,,,yes,6,,https://hangar.papermc.io/TrystageBedwars/TrystageMessage
+BungeeMessages,bungeemessages,1.4-RELEASE,names,yes,,yes,5,,https://hangar.papermc.io/LucasTHCR/BungeeMessages
+SentryRealIP,sentryrealip,1.0.0,login,,,yes,5,,https://hangar.papermc.io/authink/SentryRealIP
+MusicHud-TuneWeave,musichud_tuneweave,1.4.0-beta.1,api,,,yes,4,,https://hangar.papermc.io/MOPELotus/MusicHud-TuneWeave
+Verite,verite,1.2.7,api,,,yes,4,,https://hangar.papermc.io/CommonTea/Verite
+CraftyAutoStart,craftyautostart,1.0.0,api,,,yes,3,,https://hangar.papermc.io/NeverArchers/CraftyAutoStart
+Gamecart,gamecart,0.1.10,api,,,yes,3,,https://hangar.papermc.io/Gamecart/Gamecart
+Geyserite,geyserite,0.5.1,api,,,yes,3,,https://hangar.papermc.io/minekube/Geyserite
+minelog,minelog,1.2.2,api,,,yes,3,,https://hangar.papermc.io/LogicByteStudios/minelog
+veilping,veilping,0.3.0,bytes,,packetevents,yes,3,,https://hangar.papermc.io/noctiro/veilping
+Velo-Brand-Changer,velobrandchanger,1.0.3,api,,,yes,3,,https://hangar.papermc.io/PrayoadMii_Software/Velo-Brand-Changer
+BedBlockAPI,bedblockapi,0.2.72,api,,,yes,2,,https://hangar.papermc.io/x9nico/BedBlockAPI
+Blockedrooms,blockedrooms,0.6.0,api,,,yes,2,,https://hangar.papermc.io/Gy-mods/Blockedrooms
+FleetView,fleetview,1.0.2,api,,,yes,2,,https://hangar.papermc.io/YuketsuSh/FleetView
+GeoMOTD,geomotd,1.0.0,api,,,yes,2,,https://hangar.papermc.io/Axxtrial/GeoMOTD
+ogcloud,ogcloud,0.1.0,api,,,yes,2,,https://hangar.papermc.io/Jevzo/ogcloud
+Pifu,pifu,1.0.0,api,,,yes,2,,https://hangar.papermc.io/wangchengjin/Pifu
+MusMus_UPnP,musmus-upnp,1.0.2,api,,,yes,1,,https://hangar.papermc.io/Musa_Productions/MusMus_UPnP
+Papocity,papocity,0.1.0,api,,,yes,1,,https://hangar.papermc.io/luckyfox/Papocity
+Rivoo,rivoo,1.6.0,api,,,yes,1,,https://hangar.papermc.io/GustavoPerinazzo/Rivoo
+StonyPerms,stonyperms,0.5.13,api,,,yes,1,,https://hangar.papermc.io/andreisugu/StonyPerms
+WSC-Linker,wsclinker-velocity,1.0.8,api,,wscbridge-velocity,yes,1,,https://hangar.papermc.io/xXSchrandXx/WSC-Linker
+AdvancedVelocityManager,advancedvelocitymanager,1.6.1-SNAPSHOT-dd7b8f1,proxy,,,yes,0,1,https://github.com/MSDNicrosoft/AdvancedVelocityManager
+AfyBroker,afybroker,2.12,api,,,yes,0,5,https://github.com/AfyerDev/AfyBroker
+AnarchyQueue,anarchyqueue,3.0.13,api,,,yes,0,,https://github.com/zeroBzeroT/AnarchyQueue
+anvil,anvil,0.3.0,api,,,no,0,,https://github.com/anvilpowered/anvil
+BetterDiscordBridge,betterdiscordbridge,1.2.4,api,,,no,0,,https://github.com/Bennyboy1695/BetterDiscordBridge
+BungeeTabListPlus,bungeetablistplus,3.6.8-SNAPSHOT,objects login,,,no,0,9,https://ci.codecrafter47.de/job/BungeeTabListPlus/1177/artifact/bootstrap-velocity/build/libs/BungeeTabListPlus-Velocity-3.6.8-SNAPSHOT.jar
+velocity-chat,chat,0.1.0,api,,,yes,0,,https://github.com/confor/velocity-chat
+cloudnet-bridge,cloudnet-bridge,4.0.0-RC17,api,,,yes,0,,https://raw.githubusercontent.com/CloudNetService/launchermeta/beta/modules/cloudnet-bridge.jar
+cloudnet-syncproxy,cloudnet-syncproxy,4.0.0-RC17,api,,cloudnet-bridge,yes,0,,https://raw.githubusercontent.com/CloudNetService/launchermeta/beta/modules/cloudnet-syncproxy.jar
+CoinsPay,coinspay,0.1.0,api,,,yes,0,,https://hangar.papermc.io/CoinsPay/CoinsPay
+DynamicLoader,dynamicloader,1.3,api,,,yes,0,,https://github.com/voxelearth/DynamicLoader
+Fallback-Server,fallbackservervelocity,3.2.0,api,,,yes,0,136,https://github.com/sasi2006166/Fallback-Server
+FastLogin,fastlogin,1.12-SNAPSHOT-65a379c,names,yes,,yes,0,,https://github.com/games647/FastLogin
+florium-filter,floriumfilter,1.0,limbo,,limboapi,no,0,,https://hangar.papermc.io/aloweeed/florium-filter
+FreesiaII,freesia,1.0.6-YSM-2.6.5,bytes,,packetevents,yes,0,,https://github.com/NguyenDevs/FreesiaII
+haproxy-detector,haproxy-detector,3.0.2,raw,,,yes,0,54,https://github.com/andylizi/haproxy-detector
+HAProxy-Detector,haproxy-detector,3.2.0,raw,,,yes,0,,https://github.com/HaHaWTH/HAProxy-Detector
+LimboQueue,limboqueue,1.0-SNAPSHOT,limbo,,limboapi,no,0,,https://github.com/Elytrium/LimboQueue
+LimboReconnect,limboreconnect,1.1.7,objects login limbo,,,yes,0,,https://github.com/Elytrium/LimboReconnect
+Logger,logger-velocity,1.8.7,api,,,yes,0,,https://github.com/ExceptedPrism3/Logger
+MinecraftOTEL,minecraftotel,1.7.1,api,,,yes,0,,https://github.com/TheMeinerLP/MinecraftOTEL
+MineLink,minelink,1.2.0,api,,,yes,0,,https://hangar.papermc.io/danielmillar/MineLink
+MineRedis,mineredis,1.0.0,api,,,yes,0,,https://github.com/CarmJos/MineRedis
+MineSQL,minesql,1.4.2,api,,,yes,0,1,https://github.com/CarmJos/MineSQL
+MultiLogin,multilogin,Build_4311861,proxy,,,yes,0,,https://github.com/CaaMoe/MultiLogin
+OpenAudioMc,openaudiomc,6.10.18,api,,,yes,0,,https://github.com/Mindgamesnl/OpenAudioMc
+OpenSectors,opensectors-bridge,3.6.2,api,,,yes,0,,https://github.com/fajzu1/OpenSectors
+Ping,ping,1.0,api,,,yes,0,,https://hangar.papermc.io/floodedhong/Ping
+autopluginupdate,pluginupdater,1.0.0,api,,,yes,0,,https://hangar.papermc.io/easynoah/autopluginupdate
+PowerLib,powerlib,1.2.0,names,yes,,yes,0,2,https://github.com/albemiglio/PowerLib
+protocolize,protocolize,2.4.3:1408,objects,,,yes,0,,https://github.com/Exceptionflug/protocolize
+RexTokenX,rextokenx,1.0.0,api,,,yes,0,,https://hangar.papermc.io/alexutzerion5/RexTokenX
+ServerListPlus,serverlistplus,3.5.0,api,,,yes,0,,https://github.com/Minecrell/ServerListPlus
+ServerRestarts,serverrestartsvelocity,1.1.2,api,,,yes,0,,https://github.com/xGinko/ServerRestarts
+ShitBot,shitbotvelocity,1.3.0,api,,,yes,0,3,https://github.com/hutuyee/ShitBot
+simple-voice-chat-velocity,simplevoicechat-velocity,0.1.0,api,,,yes,0,,https://github.com/nilathedragon/simple-voice-chat-velocity
+SkinOverlay,skinoverlay,8.0.0-beta.12,api,,,no,0,,https://github.com/GeorgeV220/SkinOverlay
+spark,spark,1.10.204,names,,,yes,0,,https://ci.lucko.me/job/spark/556/artifact/spark-velocity/build/libs/spark-1.10.204-velocity.jar
+Spicord,spicord,5.8.1,api,,,yes,0,,https://github.com/Spicord/Spicord
+Synapse,synapse,1.0.0,api,,,yes,0,,https://hangar.papermc.io/SawFowl/Synapse
+RealIP,tcpshield,2.8.1,login,,,yes,0,,https://github.com/TCPShield/RealIP
+Twilight,twilight-proxy,1.0.7,api,,,yes,0,,https://github.com/siberanka/Twilight
+UnSignedVelocity,unsignedvelocity,1.4.2,objects login,,vpacketevents,no,0,7,https://github.com/4drian3d/UnSignedVelocity
+UUIDSwapper,uuid-swapper,1.0.0,api,,,yes,0,,https://github.com/ItsTauTvyDas/UUIDSwapper
+MinecraftProxyLoadBalancer,velocity-load-balancer,0.0.1,api,,,yes,0,,https://github.com/CoreyShupe/MinecraftProxyLoadBalancer
+ProxySwingFix,velocityswingfix,1.0.0-SNAPSHOT,api,,,yes,0,,https://github.com/PvPLand/ProxySwingFix
+Velope,velope,1.0.6,api,,,no,0,,https://github.com/CoffeeHubMC/Velope
+WSC-Bridge,wscbridge-velocity,3.0.4,api,,,yes,0,,https://hangar.papermc.io/xXSchrandXx/WSC-Bridge
+WSC-Sync,wscsync-velocity,1.0.8,api,,wscbridge-velocity,yes,0,,https://hangar.papermc.io/xXSchrandXx/WSC-Sync
+yuanluServerDo,yuanlu-server-do,,api,,,yes,0,3,https://github.com/MineYuanlu/yuanluServerDo
+zmusic-plugin,zmusic,2.15.0,api,,,yes,0,2,https://github.com/starhui-dev/zmusic-plugin
+ZulfBungee,zulfbungee,0.9.9-pre7,api,,,yes,0,,https://github.com/Zulfen/ZulfBungee

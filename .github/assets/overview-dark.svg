@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 474" width="880" height="474" role="img" aria-label="The Go process sits between the players and the backend servers and holds sockets, encryption, frames, login and switching. A JVM with the plugins is connected through shared memory. It sees events, and packets only if a plugin asks for them." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<defs><marker id="4cc2e6" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#4cc2e6"/></marker><marker id="656c76" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#656c76"/></marker><marker id="f0883e" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#f0883e"/></marker></defs>
+<rect x="8" y="66" width="104" height="150" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="60" y="134" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="middle">Players</text>
+<text x="60" y="153" font-size="11" fill="#9198a1" font-weight="400" text-anchor="middle">1.7.2 to 26.4.1</text>
+<rect x="768" y="66" width="104" height="150" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="820" y="127" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="middle">Backends</text>
+<text x="820" y="146" font-size="11" fill="#9198a1" font-weight="400" text-anchor="middle">Paper, Gopher,</text>
+<text x="820" y="161" font-size="11" fill="#9198a1" font-weight="400" text-anchor="middle">Fabric, ...</text>
+<rect x="168" y="14" width="544" height="218" rx="8" fill="#0c2029" stroke="#4cc2e6" stroke-width="1.5"/>
+<text x="186" y="41" font-size="17" fill="#4cc2e6" font-weight="700" text-anchor="start">burrow</text>
+<text x="250" y="41" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">the proxy, one Go process without cgo</text>
+<rect x="186" y="58" width="160" height="72" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="198" y="78" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">Leg to the client</text>
+<text x="198" y="95" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">encryption, limits,</text>
+<text x="198" y="110" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">queue with slots</text>
+<rect x="360" y="58" width="160" height="72" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="372" y="78" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">Frames</text>
+<text x="372" y="95" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">runs of packets that</text>
+<text x="372" y="110" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">nobody has to read</text>
+<rect x="534" y="58" width="160" height="72" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="546" y="78" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">Leg to the backend</text>
+<text x="546" y="95" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">forwarding of the</text>
+<text x="546" y="110" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">identity, back pressure</text>
+<rect x="186" y="144" width="247" height="72" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="198" y="164" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">Session</text>
+<text x="198" y="181" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">login, switching, kicks, chat order,</text>
+<text x="198" y="196" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">resource packs</text>
+<rect x="447" y="144" width="247" height="72" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="459" y="164" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">Proxy</text>
+<text x="459" y="181" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">servers, fallback, status, console,</text>
+<text x="459" y="196" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">velocity.toml</text>
+<path d="M114 100H184" fill="none" stroke="#4cc2e6" stroke-width="2" stroke-linejoin="round" marker-end="url(#4cc2e6)" marker-start="url(#4cc2e6)"/>
+<path d="M348 100H358" fill="none" stroke="#4cc2e6" stroke-width="2" stroke-linejoin="round" marker-end="url(#4cc2e6)" marker-start="url(#4cc2e6)"/>
+<path d="M522 100H532" fill="none" stroke="#4cc2e6" stroke-width="2" stroke-linejoin="round" marker-end="url(#4cc2e6)" marker-start="url(#4cc2e6)"/>
+<path d="M696 100H766" fill="none" stroke="#4cc2e6" stroke-width="2" stroke-linejoin="round" marker-end="url(#4cc2e6)" marker-start="url(#4cc2e6)"/>
+<rect x="168" y="250" width="544" height="64" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="186" y="272" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">Shared memory</text>
+<text x="186" y="290" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">lane 0: settings, servers, log</text>
+<text x="186" y="305" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">lanes 1 to 8: all about one player, in one order</text>
+<path d="M520 234V330" fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" marker-end="url(#f0883e)" marker-start="url(#f0883e)"/>
+<text x="530" y="286" font-size="11.5" fill="#e6edf3" font-weight="400" text-anchor="start">events, calls</text>
+<path d="M628 234V330" fill="none" stroke="#656c76" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#656c76)" marker-start="url(#656c76)"/>
+<text x="638" y="279" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">packets, if a</text>
+<text x="638" y="294" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">plugin asks</text>
+<rect x="168" y="332" width="544" height="128" rx="8" fill="#2a1a0e" stroke="#f0883e" stroke-width="1.5"/>
+<text x="186" y="359" font-size="17" fill="#f0883e" font-weight="700" text-anchor="start">java</text>
+<text x="226" y="359" font-size="12.5" fill="#9198a1" font-weight="400" text-anchor="start">the plugin host, only there when there are plugins</text>
+<rect x="186" y="374" width="160" height="72" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="198" y="394" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">velocity-api</text>
+<text x="198" y="411" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">events, commands,</text>
+<text x="198" y="426" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">scheduler, text</text>
+<rect x="360" y="374" width="160" height="72" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="372" y="394" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">Pipelines</text>
+<text x="372" y="411" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">netty channels</text>
+<text x="372" y="426" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">without a socket</text>
+<rect x="534" y="374" width="160" height="72" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="546" y="394" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start">Plugins</text>
+<text x="546" y="411" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">the same jars</text>
+<text x="546" y="426" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">as on Velocity</text>
+</svg>

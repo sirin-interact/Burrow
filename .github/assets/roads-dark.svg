@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 262" width="880" height="262" role="img" aria-label="Four roads. Direct: packets stay in Go. Picks: a few kinds of packets go through the JVM. All: every packet does. Raw: the bytes of the socket do." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<defs><marker id="4cc2e6" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#4cc2e6"/></marker><marker id="656c76" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#656c76"/></marker><marker id="f0883e" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#f0883e"/></marker></defs>
+<text x="116.0" y="24" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="middle">direct</text>
+<text x="116.0" y="43" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="middle">nothing crosses</text>
+<rect x="27" y="58" width="178" height="82" rx="8" fill="#0c2029" stroke="#4cc2e6" stroke-width="1.2"/>
+<text x="37" y="76" font-size="12.5" fill="#4cc2e6" font-weight="700" text-anchor="start">burrow</text>
+<rect x="27" y="156" width="178" height="62" rx="8" fill="#2a1a0e" stroke="#f0883e" stroke-width="1.2"/>
+<text x="37" y="208" font-size="12.5" fill="#f0883e" font-weight="700" text-anchor="start">java</text>
+<text x="116.0" y="244" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="middle">LuckPerms, SkinsRestorer</text>
+<path d="M11 102H222" fill="none" stroke="#4cc2e6" stroke-width="5" stroke-linejoin="round" marker-end="url(#4cc2e6)"/>
+<text x="332.0" y="24" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="middle">picks</text>
+<text x="332.0" y="43" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="middle">a few kinds of packets cross</text>
+<rect x="243" y="58" width="178" height="82" rx="8" fill="#0c2029" stroke="#4cc2e6" stroke-width="1.2"/>
+<text x="253" y="76" font-size="12.5" fill="#4cc2e6" font-weight="700" text-anchor="start">burrow</text>
+<rect x="243" y="156" width="178" height="62" rx="8" fill="#2a1a0e" stroke="#f0883e" stroke-width="1.2"/>
+<text x="253" y="208" font-size="12.5" fill="#f0883e" font-weight="700" text-anchor="start">java</text>
+<text x="332.0" y="244" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="middle">TAB, Velocitab</text>
+<path d="M227 98H438" fill="none" stroke="#4cc2e6" stroke-width="5" stroke-linejoin="round" marker-end="url(#4cc2e6)"/>
+<path d="M227 118H302.0V184H362.0V118H438" fill="none" stroke="#f0883e" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#f0883e)"/>
+<text x="548.0" y="24" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="middle">all</text>
+<text x="548.0" y="43" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="middle">every packet crosses</text>
+<rect x="459" y="58" width="178" height="82" rx="8" fill="#0c2029" stroke="#4cc2e6" stroke-width="1.2"/>
+<text x="469" y="76" font-size="12.5" fill="#4cc2e6" font-weight="700" text-anchor="start">burrow</text>
+<rect x="459" y="156" width="178" height="62" rx="8" fill="#2a1a0e" stroke="#f0883e" stroke-width="1.2"/>
+<text x="469" y="208" font-size="12.5" fill="#f0883e" font-weight="700" text-anchor="start">java</text>
+<text x="548.0" y="244" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="middle">ViaVersion, PacketEvents</text>
+<path d="M443 102H518.0V184H578.0V102H654" fill="none" stroke="#f0883e" stroke-width="5" stroke-linejoin="round" marker-end="url(#f0883e)"/>
+<text x="764.0" y="24" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="middle">raw</text>
+<text x="764.0" y="43" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="middle">the bytes of the socket cross</text>
+<rect x="675" y="58" width="178" height="82" rx="8" fill="#0c2029" stroke="#4cc2e6" stroke-width="1.2"/>
+<text x="685" y="76" font-size="12.5" fill="#4cc2e6" font-weight="700" text-anchor="start">burrow</text>
+<rect x="675" y="156" width="178" height="62" rx="8" fill="#2a1a0e" stroke="#f0883e" stroke-width="1.2"/>
+<text x="685" y="208" font-size="12.5" fill="#f0883e" font-weight="700" text-anchor="start">java</text>
+<text x="764.0" y="244" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="middle">Sonar</text>
+<path d="M659 102H734.0V184H794.0V102H870" fill="none" stroke="#f0883e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="3 3" marker-end="url(#f0883e)"/>
+</svg>
