@@ -10,20 +10,20 @@ Burrow is a Minecraft: Java Edition proxy written in Go that is going to run exi
 
 ## What it is for
 
-A proxy stands between the players and the servers of a network, and almost all it does is pass packets on. Burrow does that in Go, and starts a JVM only for the plugins.
+A proxy stands between the players and the servers of a network, and almost all it does is pass packets on. Burrow does that in Go, and starts a JVM only for the plugins. These are the aims; none of them is reached yet:
 
-- **The folder of a Velocity proxy keeps working**: `velocity.toml`, `forwarding.secret`, `plugins`. Only the start line changes, and the way back stays open.
-- **Plugins run unmodified.** The goal is 99 % of the published plugins that Velocity 4.4.2 itself can run.
-- **Packets that nobody wants to see never leave Go**, and what a backend has compressed is not compressed again.
+- **The folder of a Velocity proxy keeps working**: `velocity.toml`, `forwarding.secret`, `plugins`. Only the start line changes. Burrow does not rewrite these files, so an owner can go back to Velocity at any time.
+- **Plugins run unmodified**, 99 % of the published ones that start on Velocity 4.4.2 itself.
+- **Packets stay in Go unless a plugin reads packets.** With TAB a few kinds go through the JVM, with PacketEvents every packet between client and proxy does. What a backend has compressed and nobody has changed is not compressed again.
 
 ## Plugins
 
-We looked into every Velocity plugin that we could get from Modrinth and Hangar to see what they need. The public API alone is enough for 88 % of those that Velocity 4.4.2 still runs. The others reach into the proxy: ViaVersion into the network pipeline, TAB into packets, Floodgate into the login.
+We looked into every Velocity plugin that we could get from Modrinth and Hangar to see what they need. The public API alone is enough for 88 % of those that fit Velocity 4.4.2. Another 3 % look for internals of the proxy and go on without them. The others depend on internals: ViaVersion on the network pipeline, TAB on packet objects, Floodgate on the login.
 
 | Burrow offers, one after the other | Plugins that find all they need |
 |---|---:|
 | the public API | 88.0 % |
-| some names of the inside, which SkinsRestorer and CommandAPI look for | 91.9 % |
+| some internal class and field names of Velocity's proxy, for CommandAPI and v4Guard | 91.9 % |
 | packets as objects, for TAB and Velocitab | 93.6 % |
 | packets as bytes in a netty pipeline, for ViaVersion and PacketEvents | 96.7 % |
 | login and raw bytes, for Floodgate and Sonar | 98.5 % |
@@ -39,6 +39,8 @@ These numbers come from reading the jars, not from running them, so they are the
   <img src=".github/assets/overview-light.svg" alt="The Go process sits between the players and the backend servers and holds sockets, encryption, frames, login and switching. A JVM with the plugins is connected through shared memory. It sees events, and packets only if a plugin asks for them.">
 </picture>
 
+This is the plan. Nothing of it runs yet.
+
 **Go owns the connections.** Sockets, encryption, frames, login, switching between servers, limits and the console are in one Go program without cgo. Of the 145 kinds of packets that a 26.4.1 server sends during play, a proxy has to read 18. The rest goes from one socket to the other in long runs, and of a compressed packet only the first bytes are unpacked, to see its id.
 
 **The JVM owns what plugins touch**: events, commands, permissions, scheduler, text. It keeps a copy of players and servers, so a getter of the API is a field access and not a trip to another process.
@@ -52,7 +54,7 @@ These numbers come from reading the jars, not from running them, so they are the
 
 With LuckPerms and SkinsRestorer every packet stays on the first road. TAB needs the second one. ViaVersion needs the third, but only for players whose version differs from the one of their server.
 
-**Everything about one player has one order.** Events, answers, changes of state and packets of a connection travel through the same pair of ring buffers in shared memory. A plugin that adds a packet handler in `PostLoginEvent` gets every packet that follows, and one that takes its time holds up its own player only.
+**Everything about one player has one order.** Events, answers, changes of state and packets of a connection travel through the same pair of ring buffers in shared memory. A plugin that adds a packet handler in `PostLoginEvent` gets every packet that follows. An event handler that takes its time holds up only the player it is about. A packet handler that blocks holds up all players on the same event loop whose packets go through the JVM.
 
 **An event is answered when the plugin is done**, not when its method returns. No thread waits for an `EventTask` that asks a database, and the player can walk while his chat message is being checked.
 
@@ -84,7 +86,7 @@ go test ./...
 go run ./cmd/burrow --version
 ```
 
-Read [CONTRIBUTING](CONTRIBUTING.md) before you write code. Its first rule is the most important one: the proxy of Velocity is under the GPL, Burrow is under MIT, so nobody who works here copies, translates or reads its implementation.
+Read [CONTRIBUTING](CONTRIBUTING.md) before you write code. Its first rule is the most important one: the proxy of Velocity is under the GPL, Burrow is under MIT, so nobody who works on Burrow reads, copies or translates its implementation.
 
 ## License
 
